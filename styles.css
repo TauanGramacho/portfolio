@@ -164,14 +164,10 @@ button {
 
 .intro-portrait-frame {
   position: relative;
-  width: clamp(175px, 16vw, 232px);
-  padding: 12px 12px 10px;
-  background: rgba(8, 4, 6, 0.92);
-  border: 1px solid var(--border-subtle);
-  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.72), 0 0 40px rgba(var(--accent-rgb), 0.12);
+  width: clamp(185px, 16vw, 232px);
   display: flex;
   flex-direction: column;
-  gap: 8px;
+  gap: 10px;
 }
 
 .intro-portrait-inner {
@@ -193,12 +189,13 @@ button {
 .intro-portrait-tag {
   font-family: var(--font-display);
   font-weight: 800;
-  font-size: 1rem;
-  letter-spacing: 0.12em;
+  font-size: 1.08rem;
+  letter-spacing: 0.1em;
   color: var(--accent);
   text-align: center;
   text-transform: uppercase;
   line-height: 1;
+  white-space: nowrap;
 }
 
 .intro-hi {
@@ -2585,8 +2582,7 @@ a.lang-badge:hover {
   }
 
   .intro-portrait-frame {
-    width: 146px;
-    padding: 9px 9px 8px;
+    width: 152px;
   }
 
   .intro-hi {
