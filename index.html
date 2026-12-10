@@ -16,7 +16,7 @@
     href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Iceberg&family=Iceland&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=6">
 </head>
 <body class="intro-active">
   <!-- Ambient top-right crimson glow (Figma 1:134 / 54:3) -->
@@ -28,30 +28,43 @@
        ========================================================= -->
   <section class="intro-screen" id="intro-screen" aria-label="Tela de entrada">
     <div class="intro-inner">
-      <div class="intro-visual">
+      <div class="intro-hi-col">
         <h1 class="intro-hi" aria-label="Oi!">OI!</h1>
+      </div>
+
+      <div class="intro-portrait-col">
         <div class="intro-portrait-frame">
+          <img class="corner corner-tl" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
+          <img class="corner corner-tr" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
+          <img class="corner corner-bl" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
+          <img class="corner corner-br" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
           <div class="intro-portrait-inner">
             <img
               src="assets/tauan-profile.jpeg?v=2"
               alt="Foto de Tauan Gramacho"
               class="intro-photo"
             >
-            <div class="avatar-vignette" aria-hidden="true"></div>
+            <div class="intro-vignette" aria-hidden="true"></div>
           </div>
-          <span class="intro-portrait-tag">EU SOU TAUAN GRAMACHO</span>
         </div>
+        <span class="intro-portrait-tag">EU SOU TAUAN GRAMACHO</span>
       </div>
+
       <div class="intro-copy">
-        <p class="intro-welcome">BEM-VINDO AO MEU PORTFÓLIO PESSOAL.</p>
+        <img class="corner corner-tl" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
+        <img class="corner corner-tr" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
+        <img class="corner corner-bl" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
+        <img class="corner corner-br" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
+        <p class="intro-welcome">BEM-VINDO AO MEU PORTFÓLIO.</p>
         <div class="intro-desc">
           <p>
-            CRIEI ESTE PORTFÓLIO COM INTERFACE INSPIRADA EM UM SISTEMA DE GAME / SCI-FI HUD.
-            CADA PAINEL REFLETE MINHA TRAJETÓRIA REAL EM ENGENHARIA DE SOFTWARE E DADOS.
+            SOU ENGENHEIRO DE SOFTWARE PLENO COM MAIS DE 10 ANOS DE TRAJETÓRIA EM TECNOLOGIA —
+            DO INÍCIO COMO TÉCNICO EM INFORMÁTICA ATÉ A ENTREGA DE SISTEMAS FULL STACK, DADOS,
+            AUTOMAÇÃO E SOLUÇÕES COM IA.
           </p>
           <p>
-            EXPLORE REGISTROS DE EXPERIÊNCIA, CONQUISTAS, PROJETOS FULL STACK E MINHA STACK
-            DE TECNOLOGIAS — TUDO INTERATIVO E DIRETO AO PONTO.
+            AQUI VOCÊ ENCONTRA MINHA TRAJETÓRIA PROFISSIONAL, PROJETOS REAIS NO GITHUB, MINHA
+            STACK DE TECNOLOGIAS, CONQUISTAS E CANAIS DIRETOS PARA CONVERSARMOS.
           </p>
         </div>
         <div class="intro-actions">
@@ -839,6 +852,6 @@
   <!-- Toast notification -->
   <div class="hud-toast" id="hud-toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=3"></script>
 </body>
 </html>
