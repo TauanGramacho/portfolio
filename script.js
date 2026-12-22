@@ -9,6 +9,7 @@
   const LOG_ENTRIES = [
     {
       id: "atual-pleno",
+      pillLabel: "ATUAL · PLENO",
       title: "ENTRADA: DESENVOLVEDOR DE SOFTWARE PLENO — SOFTWARE, DADOS & IA",
       shortTitle: "LOG: DEV. DE SOFTWARE PLENO — ATUAL",
       date: "SET 2026 - ATUAL",
@@ -35,6 +36,7 @@
     },
     {
       id: "coelba",
+      pillLabel: "COELBA COI",
       title: "ENTRADA: ANALISTA DE DADOS / ENG. DE SOFTWARE — NEOENERGIA COELBA COI",
       shortTitle: "LOG: DADOS & SOFTWARE — NEOENERGIA COELBA COI",
       date: "MAI 2025 - ABR 2026",
@@ -61,6 +63,7 @@
     },
     {
       id: "jdr",
+      pillLabel: "JDR · TI & BI",
       title: "ENTRADA: ANALISTA DE TI — JDR",
       shortTitle: "LOG: ANALISTA DE TI — JDR",
       date: "JAN 2024 - MAR 2025",
@@ -87,6 +90,7 @@
     },
     {
       id: "medkey",
+      pillLabel: "MEDKEY · DEV",
       title: "ENTRADA: ESTAGIÁRIO FRONT-END / FULLSTACK — MEDKEY",
       shortTitle: "LOG: DEV. FRONT-END / FULLSTACK — MEDKEY",
       date: "MAI 2022 - MAI 2024",
@@ -113,6 +117,7 @@
     },
     {
       id: "sesi",
+      pillLabel: "SESI · DOCÊNCIA",
       title: "ENTRADA: PROFESSOR DE LÓGICA DE PROGRAMAÇÃO — SESI",
       shortTitle: "LOG: PROFESSOR DE LÓGICA — SESI",
       date: "JUN 2023 - DEZ 2023",
@@ -139,6 +144,7 @@
     },
     {
       id: "ucsal",
+      pillLabel: "UCSAL · BACHAREL",
       title: "ENTRADA: BACHARELADO EM ENGENHARIA DE SOFTWARE — UCSAL",
       shortTitle: "LOG: FORMAÇÃO — ENG. DE SOFTWARE (UCSAL)",
       date: "AGO 2022 - DEZ 2026",
@@ -230,12 +236,73 @@
 
   const PROJECTS = [
     {
+      id: "codenityForja",
+      shortLabel: "01 · CODENITY FORJA",
+      name: "CODENITY FORJA",
+      subtitle: "PLATAFORMA IA · BUN + REACT 19 + DOCKER + DBOS",
+      published: "PROJETO EM DESTAQUE · GITHUB",
+      url: "https://github.com/TauanGramacho/codenity-forja",
+      art: "assets/hud/proj-forja.jpg",
+      brief: "PLATAFORMA QUE CRIA SISTEMAS COM IA A PARTIR DE CONVERSA, ISOLANDO CADA PROJETO EM SEU PRÓPRIO CONTÊINER DOCKER.",
+      description:
+        "O USUÁRIO DESCREVE O SISTEMA EM UMA CONVERSA E A IA GERA O BANCO DE DADOS, A API E AS TELAS A PARTIR DE UMA BASE PRÓPRIA (ALICERCE). CADA PROJETO GERADO RODA ISOLADO EM SEU PRÓPRIO CONTÊINER DOCKER COM ENDEREÇO PRÓPRIO, CONSTRUÍDO COM TYPESCRIPT, BUN, REACT 19, TANSTACK, SHADCN/UI, ZOD, IMMUDB E POSTGRES COM DBOS.",
+      stack: ["TypeScript", "Bun", "React 19", "TanStack", "Tailwind CSS", "shadcn/ui", "Zod", "immudb", "Postgres + DBOS", "Docker", "GitHub Actions"],
+      path: "/PROJECTS/CODENITY-FORJA",
+      files: [
+        { name: "APPS/API/", meta: "AGENTE IA & CONTAINERS DOCKER" },
+        { name: "APPS/WEB/", meta: "REACT 19 · TANSTACK · SHADCN/UI" },
+        { name: "PACKAGES/DB & AUTH/", meta: "IMMUDB · POSTGRES DBOS · 2FA" },
+        { name: "DOCKER-COMPOSE.YML", meta: "AMBIENTE ISOLADO POR PROJETO" }
+      ]
+    },
+    {
+      id: "orbeCrm",
+      shortLabel: "02 · ORBE CRM",
+      name: "ORBE CRM",
+      subtitle: "CUSTOMER SUCCESS · BUN + REACT 19 + IMMUDB + DBOS",
+      published: "PROJETO EM DESTAQUE · GITHUB",
+      url: "https://github.com/TauanGramacho/orbe-crm",
+      art: "assets/hud/proj-orbe.jpg",
+      brief: "CRM DE SUCESSO DO CLIENTE DO ONBOARDING À RENOVAÇÃO COM JORNADA, SAÚDE DA CARTEIRA, ALERTAS E HISTÓRICO IMUTÁVEL.",
+      description:
+        "ACOMPANHAMENTO COMPLETO DA CARTEIRA DO ONBOARDING À RENOVAÇÃO: JORNADA POR FASE, SAÚDE DA CARTEIRA, REGISTRO DE INTERAÇÕES COM PRÓXIMA AÇÃO E PRAZO, ALERTAS DE CLIENTES SEM CONTATO OU PERTO DE RENOVAR, PAINEL DE INDICADORES E HISTÓRICO IMUTÁVEL DE CADA ALTERAÇÃO COM IMMUDB E POSTGRES + DBOS.",
+      stack: ["TypeScript", "Bun", "React 19", "Vite", "TanStack", "Tailwind CSS", "shadcn/ui", "Zod", "immudb", "Postgres + DBOS", "Docker"],
+      path: "/PROJECTS/ORBE-CRM",
+      files: [
+        { name: "APPS/WEB/", meta: "PAINEL · CARTEIRA · JORNADA" },
+        { name: "APPS/API/", meta: "INTERAÇÕES · ALERTAS · CARGA" },
+        { name: "PACKAGES/DB/", meta: "AUDITORIA IMUTÁVEL IMMUDB" },
+        { name: "PACKAGES/SHARED/", meta: "SCHEMAS ZOD COMPARTILHADOS" }
+      ]
+    },
+    {
+      id: "farolHelpdesk",
+      shortLabel: "03 · FAROL HELPDESK",
+      name: "FAROL HELPDESK",
+      subtitle: "SERVICE DESK & IA · BUN + REACT 19 + SLA + IMMUDB",
+      published: "PROJETO EM DESTAQUE · GITHUB",
+      url: "https://github.com/TauanGramacho/farol-helpdesk",
+      art: "assets/hud/proj-farol.jpg",
+      brief: "CENTRAL DE CHAMADOS ESTILO GLPI COM CHAT INTERNO, SLA EM HORÁRIO ÚTIL, QUADRO DE FILAS, BASE DE CONHECIMENTO E TRIAGEM COM IA.",
+      description:
+        "SISTEMA ESTILO GLPI EM QUE CLIENTES ABREM CHAMADOS E A EQUIPE ATENDE POR CHAT DENTRO DO CHAMADO COM ANEXOS E RESPOSTAS PRONTAS. CONTA COM PRIORIDADE CALCULADA PELA URGÊNCIA, SLA COM AVISOS ANTES DE ESTOURAR, FILAS EM LISTA E QUADRO, BASE DE CONHECIMENTO, INDICADORES CSV, 4 PERFIS RBAC E CLASSIFICAÇÃO COM IA.",
+      stack: ["TypeScript", "Bun", "React 19", "TanStack", "Tailwind CSS", "shadcn/ui", "Zod", "immudb", "Postgres + DBOS", "Classificação IA", "Docker"],
+      path: "/PROJECTS/FAROL-HELPDESK",
+      files: [
+        { name: "APPS/WEB/", meta: "CHAT · FILA & QUADRO · BASE" },
+        { name: "APPS/API/", meta: "CÁLCULO SLA · RBAC · TRIAGEM IA" },
+        { name: "PACKAGES/DB/", meta: "IMMUDB & TAREFAS DURÁVEIS DBOS" },
+        { name: "DOCS/HELPDESK.MD", meta: "REGRAS DE ATENDIMENTO & CSV" }
+      ]
+    },
+    {
       id: "safeRoad",
+      shortLabel: "04 · SAFEROAD",
       name: "SAFEROAD",
       subtitle: "IA & VISÃO COMPUTACIONAL · PYTHON + YOLO11 + TYPEDB",
       published: "PROJETO EM DESTAQUE · GITHUB",
       url: "https://github.com/TauanGramacho/SafeRoad-Project",
-      art: "assets/hud/stack-art-6.png",
+      art: "assets/hud/proj-saferoad.jpg",
       brief: "SISTEMA DE VISÃO COMPUTACIONAL COM YOLO11 EM CENAS DE TRÂNSITO (BDD100K) INTEGRADO A BASE DE CONHECIMENTO EM TYPEDB.",
       description:
         "PROJETO DE PESQUISA E PROVA DE CONCEITO COMBINANDO DETECÇÃO DE ENTIDADES DE TRÂNSITO COM YOLO11 (ULTRALYTICS, PYTHON, AVALIAÇÃO IOU/F1/MAP NO BDD100K) E RACIOCÍNIO EM GRAFO DE CONHECIMENTO COM TYPEDB / TYPEQL E DOCKER.",
@@ -249,51 +316,13 @@
       ]
     },
     {
-      id: "cotaCerta",
-      name: "COTACERTA",
-      subtitle: "FULL STACK · REACT + VITE + TAILWIND + API VERCEL",
-      published: "PROJETO PUBLICADO · GITHUB & VERCEL",
-      url: "https://github.com/TauanGramacho/cotaCerta",
-      demoUrl: "https://cotacerta-app.vercel.app",
-      art: "assets/hud/stack-art-2.png",
-      brief: "SISTEMA WEB DE ORÇAMENTOS PADRONIZADOS PARA OFICINAS E PRESTADORES COM PDF, WHATSAPP E API SERVERLESS.",
-      description:
-        "APLICAÇÃO WEB PARA CRIAÇÃO DE ORÇAMENTOS PADRONIZADOS COM CADASTRO DE CLIENTES, VEÍCULOS E SERVIÇOS, CÁLCULO AUTOMÁTICO DE PRAZO E TOTAL, GERAÇÃO DE PDF, ENVIO PARA WHATSAPP E BACKEND REST EM NODE.JS / VERCEL.",
-      stack: ["React", "Vite", "Tailwind CSS", "JavaScript", "Node.js", "REST API", "Vercel"],
-      path: "/PROJECTS/COTACERTA",
-      files: [
-        { name: "FRONTEND/REACT_QUOTES.JSX", meta: "ORÇAMENTOS & PDF" },
-        { name: "API/HEALTH.JS", meta: "SERVERLESS VERCEL" },
-        { name: "BACKEND/ROUTES_QUOTES.JS", meta: "API SERVICES · CLIENTS" },
-        { name: "WHATSAPP_SHARE.JS", meta: "COMPARTILHAMENTO RÁPIDO" }
-      ]
-    },
-    {
-      id: "acaiSavior",
-      name: "ACAI SAVIOR GOURMET",
-      subtitle: "FULL STACK · REACT + NODE.JS + SUPABASE",
-      published: "PROJETO SELECIONADO · GITHUB",
-      url: "https://github.com/TauanGramacho/acaiSavior",
-      art: "assets/hud/stack-art-1.png",
-      brief: "SISTEMA DE PEDIDOS FULLSTACK COM CARDÁPIO DIGITAL, CARRINHO, CHECKOUT E ACOMPANHAMENTO DE PEDIDOS.",
-      description:
-        "SISTEMA DE PEDIDOS FULLSTACK PARA CARDÁPIO DIGITAL, CARRINHO, CHECKOUT E ACOMPANHAMENTO DE PEDIDOS EM TEMPO REAL COM REACT, VITE, TAILWIND CSS, NODE.JS, EXPRESS E SUPABASE.",
-      stack: ["React", "Vite", "Tailwind CSS", "Node.js", "Express", "Supabase"],
-      path: "/PROJECTS/ACAI-SAVIOR",
-      files: [
-        { name: "MENU_DIGITAL_UI.JSX", meta: "CARDÁPIO & CARRINHO" },
-        { name: "CHECKOUT_FLOW.JS", meta: "PEDIDOS & STATUS" },
-        { name: "EXPRESS_API.JS", meta: "BACKEND NODE.JS" },
-        { name: "SUPABASE_DB.SQL", meta: "BANCO & PERSISTÊNCIA" }
-      ]
-    },
-    {
       id: "playTransfer",
+      shortLabel: "05 · PLAYTRANSFER",
       name: "PLAYTRANSFER",
       subtitle: "INTEGRAÇÃO · PYTHON + FLASK + OAUTH + DOCKER",
       published: "PROJETO SELECIONADO · GITHUB",
       url: "https://github.com/TauanGramacho/playTransfer",
-      art: "assets/hud/stack-art-5.png",
+      art: "assets/hud/proj-playtransfer.jpg",
       brief: "PLATAFORMA DE TRANSFERÊNCIA DE PLAYLISTS ENTRE SERVIÇOS DE MÚSICA VIA PYTHON, APIS E OAUTH.",
       description:
         "PLATAFORMA DE TRANSFERÊNCIA DE PLAYLISTS ENTRE SERVIÇOS DE MÚSICA UTILIZANDO PYTHON, FLASK, JAVASCRIPT, APIS EXTERNAS, FLUXOS OAUTH, DOCKER E DEPLOY NA FLY.IO.",
@@ -308,11 +337,12 @@
     },
     {
       id: "fighthub",
+      shortLabel: "06 · FIGHTHUB",
       name: "FIGHTHUB",
       subtitle: "FULL STACK · REACT + TYPESCRIPT + SUPABASE",
       published: "PROJETO SELECIONADO · GITHUB",
       url: "https://github.com/TauanGramacho/fightHub",
-      art: "assets/hud/stack-art-2.png",
+      art: "assets/hud/proj-fighthub.jpg",
       brief: "PLATAFORMA DE ESPORTES DE COMBATE COM PERFIS DE ATLETAS, EQUIPES, EVENTOS E RANKINGS.",
       description:
         "PLATAFORMA DE ESPORTES DE COMBATE COM PERFIS DE ATLETAS, EQUIPES, EVENTOS, RANKINGS E AUTENTICAÇÃO USANDO REACT, TYPESCRIPT, SUPABASE, POSTGRESQL, NODE.JS E VERCEL.",
@@ -327,11 +357,12 @@
     },
     {
       id: "passadorDeTurno",
+      shortLabel: "07 · PASSADOR TURNO",
       name: "PASSADOR DE TURNO",
       subtitle: "OPERAÇÃO · REACT + NODE.JS + POSTGRESQL",
       published: "PROJETO SELECIONADO · GITHUB",
       url: "https://github.com/TauanGramacho/passadorDeTurno",
-      art: "assets/hud/stack-art-3.png",
+      art: "assets/hud/proj-turnolog.jpg",
       brief: "SISTEMA DE PASSAGEM DE TURNO OPERACIONAL COM REGISTROS ESTRUTURADOS, PENDÊNCIAS E OCORRÊNCIAS.",
       description:
         "SISTEMA DE PASSAGEM DE TURNO OPERACIONAL COM REGISTROS ESTRUTURADOS, PENDÊNCIAS, OCORRÊNCIAS, EXPORTAÇÃO PDF/XLSX E COMUNICAÇÃO ENTRE EQUIPES COM REACT E NODE.JS.",
@@ -346,40 +377,22 @@
     },
     {
       id: "sirep",
+      shortLabel: "08 · SIREP",
       name: "SIREP",
-      subtitle: "WEB INSTITUCIONAL · HTML + CSS + JAVASCRIPT",
+      subtitle: "REDE ELÉTRICA · HTML5 + CSS3 + JAVASCRIPT",
       published: "PROJETO SELECIONADO · GITHUB",
       url: "https://github.com/TauanGramacho/sirep",
-      art: "assets/hud/stack-art-4.png",
-      brief: "APLICAÇÃO WEB INSTITUCIONAL COM PÁGINAS PERSONALIZADAS, ASSETS E ORGANIZAÇÃO VISUAL.",
+      art: "assets/hud/proj-sirep.jpg",
+      brief: "SISTEMA INTEGRADO DE RASTREAMENTO DE EQUIPAMENTOS DE REDE ELÉTRICA (BANCOS DE CAPACITORES, CHAVES E ALIMENTADORES).",
       description:
-        "APLICAÇÃO WEB INSTITUCIONAL DESENVOLVIDA COM HTML, CSS E JAVASCRIPT, INCLUINDO PÁGINAS PERSONALIZADAS, ASSETS ESTRUTURADOS E IDENTIDADE VISUAL RESPONSIVA.",
-      stack: ["HTML5", "CSS3", "JavaScript", "UI Responsiva"],
+        "APLICAÇÃO WEB PARA ACOMPANHAR EQUIPAMENTOS DE REDE ELÉTRICA COM LOGIN, PAINEL DE BUSCA E FILTROS POR CÓDIGO, TIPO, PROJETO, ALIMENTADOR, STATUS E PERÍODO, EDIÇÃO E PÁGINA DE DETALHES COM RASTREAMENTO, MANUTENÇÕES, HISTÓRICO E DOCUMENTOS.",
+      stack: ["HTML5", "CSS3", "JavaScript", "Figma Flow", "UI Responsiva"],
       path: "/PROJECTS/SIREP",
       files: [
-        { name: "INDEX.HTML", meta: "ESTRUTURA SEMÂNTICA" },
-        { name: "STYLES.CSS", meta: "LAYOUT & IDENTIDADE" },
-        { name: "INTERACTIONS.JS", meta: "DINÂMICA DE INTERFACE" },
-        { name: "ASSETS_PACK/", meta: "MÍDIA & ORGANIZAÇÃO" }
-      ]
-    },
-    {
-      id: "laboratorioMS",
-      name: "LABORATÓRIO DE MICROSSERVIÇOS",
-      subtitle: "ARQUITETURA · JAVA + SPRING BOOT + EUREKA",
-      published: "PROJETO ACADÊMICO · GITHUB",
-      url: "https://github.com/TauanGramacho/laboratorio_MS",
-      art: "assets/hud/stack-art-6.png",
-      brief: "ESTUDO DE ARQUITETURA DE MICROSSERVIÇOS COM JAVA, SPRING BOOT, MAVEN, H2 E EUREKA.",
-      description:
-        "PROJETO ACADÊMICO DE ESTUDO E IMPLEMENTAÇÃO DE MICROSSERVIÇOS UTILIZANDO JAVA, SPRING BOOT, MAVEN, BANCO DE DADOS H2 E EUREKA SERVICE DISCOVERY.",
-      stack: ["Java", "Spring Boot", "Maven", "H2 Database", "Eureka Discovery"],
-      path: "/PROJECTS/LABORATORIO-MS",
-      files: [
-        { name: "EUREKA_SERVER.JAVA", meta: "SERVICE DISCOVERY" },
-        { name: "MICROSERVICE_API.JAVA", meta: "SPRING BOOT REST" },
-        { name: "POM.XML", meta: "DEPENDÊNCIAS MAVEN" },
-        { name: "H2_CONFIG.YML", meta: "BANCO EM MEMÓRIA" }
+        { name: "INDEX.HTML", meta: "LOGIN & PAINEL DE FILTROS" },
+        { name: "STYLES.CSS", meta: "INTERFACE RESPONSIVA FIGMA" },
+        { name: "INTERACTIONS.JS", meta: "RASTREAMENTO & HISTÓRICO" },
+        { name: "ASSETS_PACK/", meta: "DOCUMENTOS & MANUTENÇÕES" }
       ]
     }
   ];
@@ -388,44 +401,44 @@
     {
       id: "linguagens",
       title: "LINGUAGENS",
-      subtitle: "PYTHON · JS · TS · JAVA · PHP · SQL · GO",
-      art: "assets/hud/stack-art-1.png",
-      items: ["Python", "JavaScript", "TypeScript", "Java", "PHP", "SQL", "Go", "HTML", "CSS"]
+      subtitle: "TS · JS · JAVA · PYTHON · SQL · PHP · GO",
+      art: "assets/hud/stack-art-1.jpg",
+      items: ["TypeScript", "JavaScript", "Java", "Python", "SQL", "HTML5", "CSS3", "PHP", "Go"]
     },
     {
       id: "web",
-      title: "WEB & APIS",
-      subtitle: "REACT · NEXT.JS · NODE · LARAVEL · NUXT 3",
-      art: "assets/hud/stack-art-2.png",
-      items: ["React", "Next.js", "Vite", "Vue.js", "Nuxt 3", "Laravel", "Node.js", "Express", "Zend", "Tailwind CSS", "Bootstrap", "APIs REST"]
+      title: "FRONT, BACK & APIS",
+      subtitle: "REACT 19 · BUN · TANSTACK · SPRING BOOT · NEXT.JS",
+      art: "assets/hud/stack-art-2.jpg",
+      items: ["React 19", "Bun", "TanStack (Query, Router, Table)", "Next.js", "Vite", "Tailwind CSS", "shadcn/ui", "Zod", "Java Spring Boot", "Maven", "Node.js", "Express", "Laravel", "Nuxt 3", "Better Auth", "Okta SSO", "APIs REST"]
     },
     {
       id: "dados",
       title: "DADOS, BI & QLIK",
       subtitle: "POWER BI · QLIK SENSE/VIEW · DAX · ETL",
-      art: "assets/hud/stack-art-3.png",
+      art: "assets/hud/stack-art-3.jpg",
       items: ["Power BI", "QlikView", "Qlik Sense", "Mashups Qlik", "DAX", "Power Query", "ETL", "Validação de Dados", "Automação Python", "Power Automate", "Power Apps"]
     },
     {
       id: "ia",
       title: "IA & LLMS",
-      subtitle: "APIS DE LLM · ASSISTENTES IA · PROMPT DESIGN",
-      art: "assets/hud/stack-art-4.png",
-      items: ["APIs de LLM", "Assistentes & Chatbots IA", "Prompt Design", "Respostas Embasadas em APIs", "Revisão Humana", "IA Generativa"]
+      subtitle: "GEMINI API · AGENTES & CHATBOTS · YOLO11",
+      art: "assets/hud/stack-art-4.jpg",
+      items: ["Gemini API (LLMs)", "Assistentes & Chatbots IA", "Geração de Sistemas com IA", "Prompt Design", "Respostas Embasadas em APIs", "Revisão Humana", "YOLO11 / Visão Computacional"]
     },
     {
       id: "banco",
-      title: "BANCO & CLOUD",
-      subtitle: "POSTGRESQL · NEON · SUPABASE · AWS · DOCKER",
-      art: "assets/hud/stack-art-5.png",
-      items: ["PostgreSQL", "Neon", "Supabase", "SQL Server", "NoSQL", "DBeaver", "AWS", "Docker", "Fly.io", "Vercel", "JSON / XML / YAML"]
+      title: "BANCO, DBOS & CLOUD",
+      subtitle: "POSTGRES · IMMUDB · DBOS · DRIZZLE · DOCKER",
+      art: "assets/hud/stack-art-5.jpg",
+      items: ["PostgreSQL", "immudb", "Postgres + DBOS", "Drizzle ORM", "Neon", "Supabase", "SQL Server", "TypeDB", "Docker", "GitHub Actions (CI)", "AWS", "Vercel", "Fly.io", "Microsoft Azure"]
     },
     {
       id: "infra",
       title: "INFRA & ENTREGA",
-      subtitle: "LINUX · AD · VMWARE · GLPI · ITIL · GIT",
-      art: "assets/hud/stack-art-6.png",
-      items: ["Linux", "Windows Server", "Active Directory", "VMware", "RAID", "Redes LAN/WAN/Wi-Fi", "ITIL", "GLPI", "Git", "GitHub", "Postman", "Figma"]
+      subtitle: "LINUX · AD · VMWARE · GLPI · SAILPOINT · GIT",
+      art: "assets/hud/stack-art-6.jpg",
+      items: ["Git", "GitHub", "Code Review & PRs", "Linux", "Windows Server", "Active Directory", "VMware", "RAID", "Redes LAN/WAN/Wi-Fi", "ITIL", "GLPI", "SailPoint", "Postman", "Figma"]
     }
   ];
 
@@ -446,6 +459,25 @@
     315: "MAGENTA"
   };
 
+  const VIEW_TO_HASH = {
+    beginning: "#inicio",
+    logs: "#trajetoria",
+    achievements: "#conquistas",
+    creations: "#projetos",
+    stack: "#stack",
+    about: "#sobre"
+  };
+
+  const HASH_TO_VIEW = {
+    "#hud": "beginning",
+    "#inicio": "beginning",
+    "#sobre": "about",
+    "#trajetoria": "logs",
+    "#conquistas": "achievements",
+    "#projetos": "creations",
+    "#stack": "stack"
+  };
+
   // ------------------------------------------------------------------------
   // 2. STATE
   // ------------------------------------------------------------------------
@@ -453,10 +485,12 @@
     activeView: "beginning",
     activeLogId: LOG_ENTRIES[0].id,
     projectIndex: 0,
+    isSingleProjectOpen: false,
     selectedStackId: STACK_DOMAINS[0].id,
     sfxEnabled: true,
     ambientEnabled: false,
     activeModal: null,
+    drawerOpen: false,
     visual: {
       hue: 0,
       size: 100,
@@ -520,7 +554,7 @@
       osc.type = "square";
       osc.frequency.setValueAtTime(420, now);
       osc.frequency.exponentialRampToValueAtTime(260, now + 0.045);
-      gain.gain.setValueAtTime(0.025, now);
+      gain.gain.setValueAtTime(0.024, now);
       gain.gain.exponentialRampToValueAtTime(0.001, now + 0.055);
       osc.start(now);
       osc.stop(now + 0.06);
@@ -560,10 +594,10 @@
   const introScreen = document.getElementById("intro-screen");
   const enterSystemBtn = document.getElementById("enter-system-btn");
   const hudStage = document.getElementById("hud-stage");
-  const clockServer = document.getElementById("clock-server");
-  const clockLocal = document.getElementById("clock-local");
   const typedStatus = document.getElementById("typed-status");
   const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+  const mobileDrawerClose = document.getElementById("mobile-drawer-close");
+  const mobileDrawerBackdrop = document.getElementById("mobile-drawer-backdrop");
   const sidebarLeft = document.getElementById("hud-sidebar-left");
   const modalBackdrop = document.getElementById("modal-backdrop");
   const hudToast = document.getElementById("hud-toast");
@@ -583,69 +617,152 @@
   }
 
   // ------------------------------------------------------------------------
-  // 6. INTRO SCREEN & SYSTEM ENTRY
+  // 6. MOBILE SLIDE-OVER DRAWER HELPERS
   // ------------------------------------------------------------------------
-  function enterSystem(silent = false) {
+  function setMobileDrawer(open) {
+    state.drawerOpen = Boolean(open);
+    if (sidebarLeft) {
+      sidebarLeft.classList.toggle("is-open", state.drawerOpen);
+    }
+    if (mobileDrawerBackdrop) {
+      mobileDrawerBackdrop.hidden = !state.drawerOpen;
+    }
+    if (mobileMenuBtn) {
+      mobileMenuBtn.setAttribute("aria-expanded", String(state.drawerOpen));
+    }
+  }
+
+  if (mobileMenuBtn) {
+    mobileMenuBtn.addEventListener("click", () => {
+      setMobileDrawer(!state.drawerOpen);
+      playSfx("click");
+    });
+  }
+
+  if (mobileDrawerClose) {
+    mobileDrawerClose.addEventListener("click", () => {
+      setMobileDrawer(false);
+      playSfx("click");
+    });
+  }
+
+  if (mobileDrawerBackdrop) {
+    mobileDrawerBackdrop.addEventListener("click", () => {
+      setMobileDrawer(false);
+    });
+  }
+
+  // ------------------------------------------------------------------------
+  // 7. INTRO SCREEN & SYSTEM ENTRY / REPLAY
+  // ------------------------------------------------------------------------
+  function enterSystem(silent = false, updateHash = true) {
     if (!introScreen || introScreen.classList.contains("is-hidden")) return;
     introScreen.classList.add("is-hidden");
     document.body.classList.remove("intro-active");
+    if (updateHash && VIEW_TO_HASH[state.activeView]) {
+      try {
+        history.replaceState(null, "", VIEW_TO_HASH[state.activeView]);
+      } catch {
+        // ignore history restrictions
+      }
+    }
     if (!silent) {
       playSfx("enter");
     }
+  }
+
+  function showIntroScreen() {
+    closeModal(true);
+    setMobileDrawer(false);
+    if (!introScreen) return;
+    introScreen.classList.remove("is-hidden");
+    introScreen.scrollTop = 0;
+    document.body.classList.add("intro-active");
+    try {
+      history.replaceState(null, "", window.location.pathname + window.location.search);
+    } catch {
+      // ignore history restrictions
+    }
+    playSfx("enter");
   }
 
   if (enterSystemBtn) {
     enterSystemBtn.addEventListener("click", () => enterSystem(false));
   }
 
-  // Deep-link hash support (e.g. #projetos, #trajetoria, #hud)
-  const hashMap = {
-    "#hud": "beginning",
-    "#inicio": "beginning",
-    "#sobre": "about",
-    "#trajetoria": "logs",
-    "#conquistas": "achievements",
-    "#projetos": "creations",
-    "#stack": "stack"
-  };
+  document.querySelectorAll("[data-enter-view]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetView = btn.dataset.enterView || "beginning";
+      enterSystem(false, false);
+      switchView(targetView, false, true);
+    });
+  });
 
-  if (window.location.hash && hashMap[window.location.hash.toLowerCase()]) {
-    enterSystem(true);
-    state.activeView = hashMap[window.location.hash.toLowerCase()];
+  document.querySelectorAll("[data-enter-modal]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const targetModal = btn.dataset.enterModal;
+      enterSystem(true, true);
+      if (targetModal) {
+        openModal(targetModal);
+      }
+    });
+  });
+
+  document.querySelectorAll("[data-replay-intro]").forEach((btn) => {
+    btn.addEventListener("click", showIntroScreen);
+  });
+
+  // Deep-link hash support (e.g. #projetos, #trajetoria, #hud)
+  const initialHash = window.location.hash ? window.location.hash.toLowerCase() : "";
+  if (initialHash && HASH_TO_VIEW[initialHash]) {
+    state.activeView = HASH_TO_VIEW[initialHash];
+    enterSystem(true, false);
   }
 
+  window.addEventListener("hashchange", () => {
+    const nextHash = window.location.hash ? window.location.hash.toLowerCase() : "";
+    if (nextHash && HASH_TO_VIEW[nextHash]) {
+      enterSystem(true, false);
+      switchView(HASH_TO_VIEW[nextHash], false, false);
+    }
+  });
+
   // ------------------------------------------------------------------------
-  // 7. LIVE CLOCKS (Salvador BRT + Local Time)
+  // 8. LIVE CLOCKS (Salvador BRT + Local Time across Desktop & Mobile Drawer)
   // ------------------------------------------------------------------------
   function updateClocks() {
     const now = new Date();
+    let brtText = now.toTimeString().slice(0, 5);
     try {
-      const brt = new Intl.DateTimeFormat("pt-BR", {
+      brtText = new Intl.DateTimeFormat("pt-BR", {
         hour: "2-digit",
         minute: "2-digit",
         hour12: false,
         timeZone: "America/Bahia"
       }).format(now);
-      if (clockServer) clockServer.textContent = brt;
     } catch {
-      if (clockServer) {
-        clockServer.textContent = now.toTimeString().slice(0, 5);
-      }
+      // fallback already set
     }
 
-    const local = new Intl.DateTimeFormat("pt-BR", {
+    const localText = new Intl.DateTimeFormat("pt-BR", {
       hour: "2-digit",
       minute: "2-digit",
       hour12: false
     }).format(now);
-    if (clockLocal) clockLocal.textContent = local;
+
+    document.querySelectorAll(".js-clock-server").forEach((el) => {
+      el.textContent = brtText;
+    });
+    document.querySelectorAll(".js-clock-local").forEach((el) => {
+      el.textContent = localText;
+    });
   }
 
   updateClocks();
   setInterval(updateClocks, 15000);
 
   // ------------------------------------------------------------------------
-  // 8. TYPED STATUS EFFECT ON HOME VIEW
+  // 9. TYPED STATUS EFFECT ON HOME VIEW
   // ------------------------------------------------------------------------
   let phraseIdx = 0;
   let charIdx = TYPING_PHRASES[0].length;
@@ -658,13 +775,13 @@
 
     if (!isDeleting && charIdx < current.length) {
       charIdx += 1;
-      setTimeout(tickTyping, 38);
+      setTimeout(tickTyping, 36);
       return;
     }
 
     if (isDeleting && charIdx > 0) {
       charIdx -= 1;
-      setTimeout(tickTyping, 22);
+      setTimeout(tickTyping, 20);
       return;
     }
 
@@ -672,29 +789,44 @@
     if (!isDeleting) {
       phraseIdx = (phraseIdx + 1) % TYPING_PHRASES.length;
     }
-    setTimeout(tickTyping, isDeleting ? 2200 : 260);
+    setTimeout(tickTyping, isDeleting ? 2400 : 240);
   }
-  setTimeout(tickTyping, 2000);
+  setTimeout(tickTyping, 2200);
 
   // ------------------------------------------------------------------------
-  // 9. VIEW SWITCHING (Bottom Tabs + Avatar/About)
+  // 10. VIEW SWITCHING (Bottom Tabs + Avatar/About)
   // ------------------------------------------------------------------------
-  function switchView(viewName, playSound = true) {
+  function switchView(viewName, playSound = true, syncHash = true) {
     state.activeView = viewName;
     document.querySelectorAll(".hud-view").forEach((el) => {
-      el.classList.toggle("is-active", el.dataset.view === viewName);
+      const isMatch = el.dataset.view === viewName;
+      el.classList.toggle("is-active", isMatch);
+      if (isMatch) {
+        el.scrollTop = 0;
+      }
     });
+
     document.querySelectorAll(".nav-tab").forEach((tab) => {
-      tab.classList.toggle("is-active", tab.dataset.navView === viewName);
+      const active = tab.dataset.navView === viewName;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-current", active ? "page" : "false");
     });
 
     if (viewName === "creations") {
       showCreationsCarousel();
     }
 
-    if (sidebarLeft && sidebarLeft.classList.contains("is-open")) {
-      sidebarLeft.classList.remove("is-open");
-      if (mobileMenuBtn) mobileMenuBtn.setAttribute("aria-expanded", "false");
+    setMobileDrawer(false);
+
+    if (syncHash && (!introScreen || introScreen.classList.contains("is-hidden"))) {
+      const nextHash = VIEW_TO_HASH[viewName];
+      if (nextHash) {
+        try {
+          history.replaceState(null, "", nextHash);
+        } catch {
+          // ignore history restrictions
+        }
+      }
     }
 
     if (playSound) playSfx("click");
@@ -702,21 +834,26 @@
 
   document.querySelectorAll("[data-nav-view]").forEach((trigger) => {
     trigger.addEventListener("click", () => {
-      switchView(trigger.dataset.navView, true);
+      switchView(trigger.dataset.navView, true, true);
     });
   });
 
-  if (mobileMenuBtn && sidebarLeft) {
-    mobileMenuBtn.addEventListener("click", () => {
-      const open = sidebarLeft.classList.toggle("is-open");
-      mobileMenuBtn.setAttribute("aria-expanded", String(open));
-      playSfx("click");
-    });
+  // ------------------------------------------------------------------------
+  // 11. DATA LOGS VIEW (Trajetória — Figma 3:186)
+  // ------------------------------------------------------------------------
+  function selectLogEntry(logId, scrollToTop = false) {
+    state.activeLogId = logId;
+    playSfx("click");
+    renderLogs();
+
+    if (scrollToTop) {
+      const logsView = document.querySelector(".hud-view--logs");
+      if (logsView && logsView.scrollTop > 80) {
+        logsView.scrollTo({ top: 0, behavior: "smooth" });
+      }
+    }
   }
 
-  // ------------------------------------------------------------------------
-  // 10. DATA LOGS VIEW (Trajetória — Figma 3:186)
-  // ------------------------------------------------------------------------
   function renderLogs() {
     const entry = LOG_ENTRIES.find((item) => item.id === state.activeLogId) || LOG_ENTRIES[0];
     const logTitle = document.getElementById("log-title");
@@ -725,11 +862,37 @@
     const logStatus = document.getElementById("log-status");
     const cardsGrid = document.getElementById("log-cards-grid");
     const listEl = document.getElementById("older-logs-list");
+    const quickPills = document.getElementById("log-quick-pills");
 
     if (logTitle) logTitle.textContent = entry.title;
     if (logDate) logDate.textContent = `DATA: ${entry.date}`;
     if (logLocation) logLocation.textContent = entry.location;
     if (logStatus) logStatus.textContent = entry.status;
+
+    if (quickPills) {
+      quickPills.innerHTML = LOG_ENTRIES.map(
+        (item) => `
+        <button
+          type="button"
+          class="hud-quick-pill ${item.id === entry.id ? "is-active" : ""}"
+          data-quick-log-id="${item.id}"
+        >
+          ${item.pillLabel}
+        </button>
+      `
+      ).join("");
+
+      quickPills.querySelectorAll("[data-quick-log-id]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectLogEntry(btn.dataset.quickLogId, false);
+        });
+      });
+
+      const activePill = quickPills.querySelector(".hud-quick-pill.is-active");
+      if (activePill && quickPills.scrollWidth > quickPills.clientWidth) {
+        activePill.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+      }
+    }
 
     if (cardsGrid) {
       cardsGrid.innerHTML = entry.cards
@@ -760,32 +923,37 @@
 
       listEl.querySelectorAll("[data-log-id]").forEach((btn) => {
         btn.addEventListener("click", () => {
-          state.activeLogId = btn.dataset.logId;
-          playSfx("click");
-          renderLogs();
+          selectLogEntry(btn.dataset.logId, true);
         });
       });
     }
   }
 
   // ------------------------------------------------------------------------
-  // 11. ACHIEVEMENTS VIEW (Conquistas — Figma 3:641)
+  // 12. ACHIEVEMENTS VIEW (Conquistas — Figma 3:641)
   // ------------------------------------------------------------------------
   function renderAchievements() {
     const feed = document.getElementById("ach-feed");
     const countEl = document.getElementById("ach-count");
     const circle = document.getElementById("ach-progress-circle");
+    const countAchievedEl = document.getElementById("filter-count-achieved");
+    const countProgressEl = document.getElementById("filter-count-progress");
     if (!feed) return;
 
     const checkedStatuses = Array.from(
       document.querySelectorAll(".ach-filters input[type='checkbox']:checked")
     ).map((cb) => cb.value);
 
-    const achievedCount = ACHIEVEMENTS.filter((a) => a.status === "achieved").length;
-    if (countEl) countEl.textContent = `${achievedCount}/${ACHIEVEMENTS.length}`;
+    const totalAchieved = ACHIEVEMENTS.filter((a) => a.status === "achieved").length;
+    const totalOngoing = ACHIEVEMENTS.filter((a) => a.status !== "achieved").length;
+
+    if (countAchievedEl) countAchievedEl.textContent = `(${totalAchieved})`;
+    if (countProgressEl) countProgressEl.textContent = `(${totalOngoing})`;
+    if (countEl) countEl.textContent = `${totalAchieved}/${ACHIEVEMENTS.length}`;
+
     if (circle) {
       const circumference = 2 * Math.PI * 48;
-      const offset = circumference * (1 - achievedCount / ACHIEVEMENTS.length);
+      const offset = circumference * (1 - totalAchieved / ACHIEVEMENTS.length);
       circle.style.strokeDasharray = String(circumference);
       circle.style.strokeDashoffset = String(offset);
     }
@@ -800,7 +968,7 @@
     const renderCard = (item) => `
       <article class="ach-card ach-card--${item.rarity} ${item.status !== "achieved" ? "is-ongoing" : ""}">
         <div class="ach-badge-col">
-          <img src="${item.badge}" alt="" width="68" height="68">
+          <img src="${item.badge}" alt="" width="64" height="64" loading="lazy" decoding="async">
           <span class="ach-rarity-bar">${item.rarityLabel}</span>
         </div>
         <div class="ach-content">
@@ -819,11 +987,11 @@
       html += achievedItems.map(renderCard).join("");
     }
     if (futureItems.length) {
-      html += `<h3 class="ach-group-title">EM EVOLUÇÃO &amp; PRÓXIMAS METAS:</h3>`;
+      html += `<h3 class="ach-group-title">EM EVOLUÇÃO CONTÍNUA:</h3>`;
       html += futureItems.map(renderCard).join("");
     }
     if (!html) {
-      html = `<p class="ach-summary">SELECIONE AO MENOS UM FILTRO À DIREITA PARA EXIBIR AS CONQUISTAS.</p>`;
+      html = `<p class="ach-summary">ATIVE AO MENOS UM FILTRO PARA EXIBIR AS CONQUISTAS.</p>`;
     }
 
     feed.innerHTML = html;
@@ -837,12 +1005,13 @@
   });
 
   // ------------------------------------------------------------------------
-  // 12. CREATIONS / PROJECTS VIEW (Figma 6:2 & 5:1621)
+  // 13. CREATIONS / PROJECTS VIEW (Carousel + Quick Jump + Swipe + Explorer)
   // ------------------------------------------------------------------------
   const carouselView = document.getElementById("creations-carousel-view");
   const singleView = document.getElementById("creation-single-view");
 
   function showCreationsCarousel() {
+    state.isSingleProjectOpen = false;
     if (carouselView) carouselView.hidden = false;
     if (singleView) singleView.hidden = true;
     renderProjectsCarousel();
@@ -861,11 +1030,44 @@
     const activeCard = document.getElementById("carousel-active-card");
     const nextCard = document.getElementById("carousel-next-card");
     const detailsEl = document.getElementById("carousel-details");
+    const quickPills = document.getElementById("projects-quick-pills");
+    const mobileCounter = document.getElementById("carousel-mobile-counter");
+
+    if (mobileCounter) {
+      mobileCounter.textContent = `${idx + 1} / ${total} · DESLIZE`;
+    }
+
+    if (quickPills) {
+      quickPills.innerHTML = PROJECTS.map(
+        (proj, i) => `
+        <button
+          type="button"
+          class="hud-quick-pill ${i === idx ? "is-active" : ""}"
+          data-proj-index="${i}"
+        >
+          ${proj.shortLabel}
+        </button>
+      `
+      ).join("");
+
+      quickPills.querySelectorAll("[data-proj-index]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.projectIndex = Number(btn.dataset.projIndex);
+          playSfx("click");
+          renderProjectsCarousel();
+        });
+      });
+
+      const activePill = quickPills.querySelector(".hud-quick-pill.is-active");
+      if (activePill && quickPills.scrollWidth > quickPills.clientWidth) {
+        activePill.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+      }
+    }
 
     const renderSideHtml = (p) => `
       <span class="proj-card-meta">${p.published}</span>
       <div class="proj-visual-mock" style="background-image:url('${p.art}'); height: 185px;">
-        <span class="proj-visual-title" style="font-size:1.55rem;">${p.name}</span>
+        <span class="proj-visual-title" style="font-size:1.5rem;">${p.name}</span>
         <span class="proj-visual-tags">${p.stack.slice(0, 3).join(" · ")}</span>
       </div>
       <span class="proj-card-meta">${p.subtitle}</span>
@@ -882,14 +1084,14 @@
         <img class="corner corner-br" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
         <span class="proj-card-meta">${currProj.published}</span>
         <div class="proj-visual-mock" style="background-image:url('${currProj.art}')">
-          <span class="proj-visual-badge">DESTAQUE</span>
+          <span class="proj-visual-badge">${currProj.demoUrl ? "ONLINE + GITHUB" : "DESTAQUE"}</span>
           <span class="proj-visual-title">${currProj.name}</span>
           <span class="proj-visual-tags">${currProj.stack.join(" · ")}</span>
         </div>
         <div class="proj-card-footer">
           <button type="button" class="hud-outline-btn" id="inspect-project-btn">INSPECIONAR</button>
-          ${currProj.demoUrl ? `<a class="hud-outline-btn" href="${currProj.demoUrl}" target="_blank" rel="noreferrer">DEMO</a>` : ""}
-          <a class="hud-solid-btn" href="${currProj.url}" target="_blank" rel="noreferrer">VER GITHUB</a>
+          ${currProj.demoUrl ? `<a class="hud-outline-btn" href="${currProj.demoUrl}" target="_blank" rel="noreferrer">DEMO ↗</a>` : ""}
+          <a class="hud-solid-btn" href="${currProj.url}" target="_blank" rel="noreferrer">GITHUB ↗</a>
         </div>
       `;
 
@@ -911,15 +1113,21 @@
         <p class="proj-sub">${currProj.subtitle}</p>
         <p class="proj-desc">${currProj.description}</p>
         <div class="proj-underline"></div>
-        <div class="proj-counter">${idx + 1}/${total}</div>
+        <div class="proj-counter">${idx + 1} / ${total}</div>
       `;
     }
   }
 
   function openSingleProject(project) {
     if (!carouselView || !singleView) return;
+    state.isSingleProjectOpen = true;
     carouselView.hidden = true;
     singleView.hidden = false;
+
+    const creationsView = document.querySelector(".hud-view--creations");
+    if (creationsView) creationsView.scrollTop = 0;
+
+    const firstFile = project.files[0];
 
     singleView.innerHTML = `
       <div class="single-grid">
@@ -963,34 +1171,54 @@
             <div class="explorer-files">
               ${project.files
                 .map(
-                  (f) => `
-                  <div class="explorer-file-item">
+                  (f, i) => `
+                  <button
+                    type="button"
+                    class="explorer-file-item ${i === 0 ? "is-selected" : ""}"
+                    data-file-name="${f.name}"
+                    data-file-meta="${f.meta}"
+                  >
                     <span class="explorer-file-icon">SYS</span>
                     <div class="explorer-file-meta">
                       <strong>${f.name}</strong>
                       <span>${f.meta}</span>
                     </div>
-                  </div>
+                  </button>
                 `
                 )
                 .join("")}
             </div>
+            <div class="explorer-inspector-bar" id="explorer-inspector-bar">
+              MÓDULO ATIVO: ${firstFile ? `${firstFile.name} — ${firstFile.meta}` : project.path}
+            </div>
           </div>
 
           <div class="single-footer-actions">
-            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <div class="single-primary-links">
               <a class="hud-solid-btn" href="${project.url}" target="_blank" rel="noreferrer">
-                ABRIR REPOSITÓRIO NO GITHUB
+                ABRIR REPOSITÓRIO NO GITHUB ↗
               </a>
-              ${project.demoUrl ? `<a class="hud-outline-btn" href="${project.demoUrl}" target="_blank" rel="noreferrer">ABRIR DEMO ONLINE</a>` : ""}
+              ${project.demoUrl ? `<a class="hud-outline-btn" href="${project.demoUrl}" target="_blank" rel="noreferrer">ABRIR DEMO ONLINE ↗</a>` : ""}
             </div>
             <button type="button" class="hud-outline-btn" id="back-projects-btn">
-              VOLTAR PARA TODOS OS PROJETOS
+              ← TODOS OS PROJETOS
             </button>
           </div>
         </div>
       </div>
     `;
+
+    const inspectorBar = document.getElementById("explorer-inspector-bar");
+    singleView.querySelectorAll(".explorer-file-item").forEach((fileBtn) => {
+      fileBtn.addEventListener("click", () => {
+        singleView.querySelectorAll(".explorer-file-item").forEach((el) => el.classList.remove("is-selected"));
+        fileBtn.classList.add("is-selected");
+        if (inspectorBar) {
+          inspectorBar.textContent = `MÓDULO ATIVO: ${fileBtn.dataset.fileName} — ${fileBtn.dataset.fileMeta}`;
+        }
+        playSfx("click");
+      });
+    });
 
     const backFn = () => {
       playSfx("click");
@@ -1001,11 +1229,6 @@
     if (backBtn) backBtn.addEventListener("click", backFn);
     if (closeBtn) closeBtn.addEventListener("click", backFn);
   }
-
-  const prevBtn = document.getElementById("carousel-prev-btn");
-  const nextBtn = document.getElementById("carousel-next-btn");
-  const prevCardBtn = document.getElementById("carousel-prev-card");
-  const nextCardBtn = document.getElementById("carousel-next-card");
 
   const goPrevProject = () => {
     state.projectIndex -= 1;
@@ -1018,13 +1241,52 @@
     renderProjectsCarousel();
   };
 
-  if (prevBtn) prevBtn.addEventListener("click", goPrevProject);
-  if (nextBtn) nextBtn.addEventListener("click", goNextProject);
-  if (prevCardBtn) prevCardBtn.addEventListener("click", goPrevProject);
-  if (nextCardBtn) nextCardBtn.addEventListener("click", goNextProject);
+  ["carousel-prev-btn", "carousel-prev-card", "carousel-mobile-prev"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("click", goPrevProject);
+  });
+
+  ["carousel-next-btn", "carousel-next-card", "carousel-mobile-next"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("click", goNextProject);
+  });
+
+  // Touch Swipe Gesture on Carousel Stage
+  const carouselStage = document.getElementById("carousel-stage");
+  if (carouselStage) {
+    let touchStartX = 0;
+    let touchStartY = 0;
+
+    carouselStage.addEventListener(
+      "touchstart",
+      (e) => {
+        if (!e.touches || e.touches.length !== 1) return;
+        touchStartX = e.touches[0].clientX;
+        touchStartY = e.touches[0].clientY;
+      },
+      { passive: true }
+    );
+
+    carouselStage.addEventListener(
+      "touchend",
+      (e) => {
+        if (!e.changedTouches || e.changedTouches.length !== 1) return;
+        const dx = e.changedTouches[0].clientX - touchStartX;
+        const dy = e.changedTouches[0].clientY - touchStartY;
+        if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.25) {
+          if (dx < 0) {
+            goNextProject();
+          } else {
+            goPrevProject();
+          }
+        }
+      },
+      { passive: true }
+    );
+  }
 
   // ------------------------------------------------------------------------
-  // 13. STACK VIEW (Figma 5:2081 Grid)
+  // 14. STACK VIEW (Figma 5:2081 Grid)
   // ------------------------------------------------------------------------
   function renderStack() {
     const grid = document.getElementById("stack-art-grid");
@@ -1033,7 +1295,10 @@
 
     if (detail) {
       detail.innerHTML = `
-        <h3>${active.title}</h3>
+        <div class="stack-detail-head">
+          <h3>${active.title}</h3>
+          <span class="stack-detail-count">${active.items.length} TECNOLOGIAS</span>
+        </div>
         <div class="stack-chips">
           ${active.items.map((tech) => `<span class="stack-chip">${tech}</span>`).join("")}
         </div>
@@ -1049,7 +1314,8 @@
           data-stack-id="${domain.id}"
         >
           <div class="stack-art-thumb">
-            <img src="${domain.art}" alt="${domain.title}" loading="lazy">
+            <img src="${domain.art}" alt="${domain.title}" width="800" height="800" loading="lazy" decoding="async">
+            <span class="stack-art-badge">${domain.items.length} ITENS</span>
           </div>
           <span class="stack-art-title">${domain.title}</span>
           <span class="stack-art-sub">${domain.subtitle}</span>
@@ -1062,21 +1328,27 @@
           state.selectedStackId = btn.dataset.stackId;
           playSfx("click");
           renderStack();
+
+          if (window.innerWidth <= 900 && detail) {
+            detail.scrollIntoView({ behavior: "smooth", block: "nearest" });
+          }
         });
       });
     }
   }
 
   // ------------------------------------------------------------------------
-  // 14. MODALS & 3D HUD TILT
+  // 15. MODALS & 3D HUD TILT
   // ------------------------------------------------------------------------
   function openModal(modalName) {
+    setMobileDrawer(false);
     closeModal(true);
     const modalEl = document.getElementById(`modal-${modalName}`);
     if (!modalEl || !modalBackdrop) return;
 
     state.activeModal = modalName;
     modalBackdrop.hidden = false;
+    modalBackdrop.scrollTop = 0;
     modalEl.hidden = false;
 
     const isCenter = modalName === "visual";
@@ -1125,7 +1397,33 @@
     });
   }
 
-  // Open for Hire Form submission -> opens WhatsApp / Email cleanly
+  // Copy Email Button in Connection Modal
+  const copyEmailBtn = document.getElementById("copy-email-btn");
+  if (copyEmailBtn) {
+    copyEmailBtn.addEventListener("click", async () => {
+      const email = copyEmailBtn.dataset.copyText || "tauangramacho.dev@gmail.com";
+      try {
+        await navigator.clipboard.writeText(email);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = email;
+        ta.style.position = "fixed";
+        ta.style.opacity = "0";
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+      playSfx("xp");
+      copyEmailBtn.textContent = "COPIADO ✓";
+      showToast("E-MAIL COPIADO PARA A ÁREA DE TRANSFERÊNCIA!");
+      setTimeout(() => {
+        copyEmailBtn.textContent = "COPIAR";
+      }, 2200);
+    });
+  }
+
+  // Open for Hire Form submission -> opens WhatsApp cleanly
   const hireForm = document.getElementById("hire-form");
   if (hireForm) {
     hireForm.addEventListener("submit", (e) => {
@@ -1147,7 +1445,7 @@
   }
 
   // ------------------------------------------------------------------------
-  // 15. VISUAL CONFIGURATOR (Live CSS Variables + localStorage)
+  // 16. VISUAL CONFIGURATOR (Live CSS Variables + Presets + localStorage)
   // ------------------------------------------------------------------------
   const sliderHue = document.getElementById("slider-hue");
   const sliderSize = document.getElementById("slider-size");
@@ -1157,6 +1455,8 @@
   const textReadout = document.getElementById("text-readout");
   const saveVisualBtn = document.getElementById("save-visual-btn");
   const discardVisualBtn = document.getElementById("discard-visual-btn");
+  const resetVisualBtn = document.getElementById("reset-visual-btn");
+  const huePresetButtons = document.querySelectorAll("[data-hue-preset]");
 
   function getHueLabel(deg) {
     const keys = Object.keys(HUE_PRESETS).map(Number);
@@ -1182,9 +1482,12 @@
     if (hueReadout) hueReadout.textContent = getHueLabel(cfg.hue);
     if (sizeReadout) sizeReadout.textContent = `${cfg.size}%`;
     if (textReadout) textReadout.textContent = `${cfg.text}%`;
+
+    huePresetButtons.forEach((btn) => {
+      btn.classList.toggle("is-active", Number(btn.dataset.huePreset) === cfg.hue);
+    });
   }
 
-  // Load saved config from localStorage
   try {
     const raw = localStorage.getItem("tauan_hud_visual_v1");
     if (raw) {
@@ -1214,6 +1517,24 @@
   if (sliderSize) sliderSize.addEventListener("input", onSliderPreview);
   if (sliderText) sliderText.addEventListener("input", onSliderPreview);
 
+  huePresetButtons.forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const hue = Number(btn.dataset.huePreset || 0);
+      playSfx("click");
+      applyVisualConfig({
+        ...state.visual,
+        hue
+      });
+    });
+  });
+
+  if (resetVisualBtn) {
+    resetVisualBtn.addEventListener("click", () => {
+      playSfx("click");
+      applyVisualConfig({ hue: 0, size: 100, text: 100 });
+    });
+  }
+
   if (saveVisualBtn) {
     saveVisualBtn.addEventListener("click", () => {
       state.savedVisual = { ...state.visual };
@@ -1224,7 +1545,7 @@
       }
       closeModal(true);
       playSfx("xp");
-      showToast("CONFIGURAÇÕES SALVAS NO DISCO!");
+      showToast("CONFIGURAÇÕES VISUAIS SALVAS!");
     });
   }
 
@@ -1236,32 +1557,38 @@
   }
 
   // ------------------------------------------------------------------------
-  // 16. SYSTEM AUDIO TOGGLES
+  // 17. SYSTEM AUDIO TOGGLES (Synced across Desktop & Mobile Drawer)
   // ------------------------------------------------------------------------
-  const toggleSfxBtn = document.getElementById("toggle-sfx");
-  const toggleAmbientBtn = document.getElementById("toggle-ambient");
+  function syncAudioButtons() {
+    document.querySelectorAll("[data-toggle-sfx]").forEach((btn) => {
+      btn.classList.toggle("is-on", state.sfxEnabled);
+      btn.setAttribute("aria-pressed", String(state.sfxEnabled));
+    });
+    document.querySelectorAll("[data-toggle-ambient]").forEach((btn) => {
+      btn.classList.toggle("is-on", state.ambientEnabled);
+      btn.setAttribute("aria-pressed", String(state.ambientEnabled));
+    });
+  }
 
-  if (toggleSfxBtn) {
-    toggleSfxBtn.addEventListener("click", () => {
+  document.querySelectorAll("[data-toggle-sfx]").forEach((btn) => {
+    btn.addEventListener("click", () => {
       state.sfxEnabled = !state.sfxEnabled;
-      toggleSfxBtn.classList.toggle("is-on", state.sfxEnabled);
-      toggleSfxBtn.setAttribute("aria-pressed", String(state.sfxEnabled));
+      syncAudioButtons();
       if (state.sfxEnabled) playSfx("click");
     });
-  }
+  });
 
-  if (toggleAmbientBtn) {
-    toggleAmbientBtn.addEventListener("click", () => {
+  document.querySelectorAll("[data-toggle-ambient]").forEach((btn) => {
+    btn.addEventListener("click", () => {
       const next = !state.ambientEnabled;
-      toggleAmbientBtn.classList.toggle("is-on", next);
-      toggleAmbientBtn.setAttribute("aria-pressed", String(next));
       toggleAmbientAudio(next);
+      syncAudioButtons();
       playSfx("click");
     });
-  }
+  });
 
   // ------------------------------------------------------------------------
-  // 17. CV DOWNLOAD HANDLER (Supports both PT-BR & EN PDFs)
+  // 18. CV DOWNLOAD HANDLER (Supports both PT-BR & EN PDFs)
   // ------------------------------------------------------------------------
   document.querySelectorAll("[data-download-cv]").forEach((link) => {
     link.addEventListener("click", async (event) => {
@@ -1271,6 +1598,7 @@
       const filename = link.getAttribute("download") || "curriculo-tauan-gramacho-pt.pdf";
       try {
         const response = await fetch(href);
+        if (!response.ok) throw new Error("HTTP error");
         const blob = await response.blob();
         const objectUrl = URL.createObjectURL(blob);
         const tempLink = document.createElement("a");
@@ -1292,33 +1620,66 @@
   });
 
   // ------------------------------------------------------------------------
-  // 18. KEYBOARD SHORTCUTS ([Enter] & [Esc])
+  // 19. KEYBOARD SHORTCUTS ([Enter], [Esc], [ArrowLeft], [ArrowRight])
   // ------------------------------------------------------------------------
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" && introScreen && !introScreen.classList.contains("is-hidden")) {
+    const isIntroVisible = introScreen && !introScreen.classList.contains("is-hidden");
+
+    if (event.key === "Enter" && isIntroVisible) {
+      if (document.activeElement && document.activeElement.hasAttribute("data-enter-view")) {
+        return;
+      }
+      if (document.activeElement && document.activeElement.hasAttribute("data-enter-modal")) {
+        return;
+      }
       event.preventDefault();
       enterSystem(false);
       return;
     }
 
-    if (event.key === "Escape" && state.activeModal) {
-      event.preventDefault();
-      closeModal(false);
-      return;
+    if (event.key === "Escape") {
+      if (state.activeModal) {
+        event.preventDefault();
+        closeModal(false);
+        return;
+      }
+      if (state.drawerOpen) {
+        event.preventDefault();
+        setMobileDrawer(false);
+        return;
+      }
+      if (!isIntroVisible && state.activeView === "creations" && state.isSingleProjectOpen) {
+        event.preventDefault();
+        playSfx("click");
+        showCreationsCarousel();
+        return;
+      }
     }
 
     if (event.key === "Enter" && state.activeModal === "visual" && saveVisualBtn) {
       event.preventDefault();
       saveVisualBtn.click();
+      return;
+    }
+
+    if (!isIntroVisible && !state.activeModal && !state.drawerOpen && state.activeView === "creations" && !state.isSingleProjectOpen) {
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        goPrevProject();
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        goNextProject();
+      }
     }
   });
 
   // ------------------------------------------------------------------------
-  // 19. INITIAL RENDER
+  // 20. INITIAL RENDER
   // ------------------------------------------------------------------------
   renderLogs();
   renderAchievements();
   renderProjectsCarousel();
   renderStack();
-  switchView(state.activeView, false);
+  syncAudioButtons();
+  switchView(state.activeView, false, false);
 })();

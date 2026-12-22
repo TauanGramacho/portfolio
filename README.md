@@ -4,13 +4,13 @@ Página estática pronta para publicação no GitHub Pages, reformulada com inte
 
 ## Arquivos principais
 
-- `index.html`: estrutura completa do HUD (tela de entrada, 6 visões interativas e 4 modais com perspectiva 3D)
-- `styles.css`: identidade visual dark crimson (`#000003` + `#E84A4A`), tipografia `Big Shoulders Display`, `Iceland` e `Iceberg`, e layout responsivo
-- `script.js`: navegação por abas, logs interativos de trajetória, filtros de conquistas, carrossel 3D + explorador de projetos, configurador visual persistente em `localStorage`, relógios ao vivo e efeitos sonoros em Web Audio API
+- `index.html`: estrutura completa do HUD (tela de entrada responsiva, 6 visões interativas, gaveta mobile deslizante, dock inferior mobile e 4 modais com perspectiva 3D)
+- `styles.css`: identidade visual dark crimson (`#000003` + `#E84A4A`), tipografia `Big Shoulders Display`, `Iceland` e `Iceberg`, e arquitetura responsiva desktop + app-shell mobile (`100dvh`, `safe-area-inset`)
+- `script.js`: navegação por abas com deep-link por hash (`#inicio`, `#trajetoria`, `#conquistas`, `#projetos`, `#stack`, `#sobre`), logs interativos com atalhos rápidos, filtros de conquistas, carrossel 3D com suporte a swipe touch + explorador interativo de projetos, cópia rápida de e-mail, presets de cores do configurador visual persistentes em `localStorage`, relógios ao vivo e efeitos sonoros em Web Audio API
 - `assets/tauan-profile.jpeg`: foto de perfil atualizada
 - `assets/curriculo-tauan-gramacho-pt.pdf`: currículo atualizado em português (PT-BR)
 - `assets/curriculo-tauan-gramacho-en.pdf`: currículo atualizado em inglês (EN)
-- `assets/hud/`: assets visuais e SVGs do HUD
+- `assets/hud/`: SVGs e ilustrações otimizadas do HUD (~93% mais leves para carregamento rápido em redes móveis)
 
 ## Visualizar localmente
 

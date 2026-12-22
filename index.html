@@ -2,21 +2,37 @@
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta
     name="description"
-    content="Portfólio de Tauan Gramacho — Engenheiro de Software com foco em desenvolvimento full stack, dados, automação e produtos digitais."
+    content="Portfólio de Tauan Gramacho — Engenheiro de Software Pleno com foco em desenvolvimento full stack, dados, automação, IA e produtos digitais."
   >
   <meta name="theme-color" content="#000003">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Tauan Gramacho | Engenheiro de Software Pleno">
+  <meta
+    property="og:description"
+    content="Engenheiro de Software Pleno (Forward Deployed) — Sistemas Full Stack, Dados, BI, Automação e IA. Confira projetos reais, trajetória e stack."
+  >
+  <meta property="og:image" content="assets/tauan-profile.jpeg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tauan Gramacho | Engenheiro de Software Pleno">
+  <meta
+    name="twitter:description"
+    content="Sistemas Full Stack, Dados, Automação e IA — Portfólio interativo Sci-Fi HUD."
+  >
   <title>Tauan Gramacho | Engenheiro de Software</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg?v=2">
+  <link rel="preload" as="image" href="assets/tauan-profile.jpeg?v=2">
+  <link rel="preload" as="image" href="assets/hud/hero-whale.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
     href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800&family=Iceberg&family=Iceland&display=swap"
     rel="stylesheet"
   >
-  <link rel="stylesheet" href="styles.css?v=6">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body class="intro-active">
   <!-- Ambient top-right crimson glow (Figma 1:134 / 54:3) -->
@@ -24,12 +40,20 @@
   <div class="scanlines" aria-hidden="true"></div>
 
   <!-- =========================================================
-       SPLASH / ENTRY SCREEN (Figma 54:2)
+       SPLASH / ENTRY SCREEN (Figma 54:2 — Desktop & Mobile Optimized)
        ========================================================= -->
   <section class="intro-screen" id="intro-screen" aria-label="Tela de entrada">
     <div class="intro-inner">
       <div class="intro-hi-col">
+        <span class="intro-mobile-status">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>SISTEMA ONLINE · SALVADOR, BA</span>
+        </span>
         <h1 class="intro-hi" aria-label="Oi!">OI!</h1>
+        <div class="intro-mobile-id">
+          <strong class="intro-mobile-name">EU SOU TAUAN GRAMACHO</strong>
+          <span class="intro-mobile-role">ENGENHEIRO DE SOFTWARE PLENO</span>
+        </div>
       </div>
 
       <div class="intro-portrait-col">
@@ -43,6 +67,9 @@
               src="assets/tauan-profile.jpeg?v=2"
               alt="Foto de Tauan Gramacho"
               class="intro-photo"
+              width="764"
+              height="1024"
+              decoding="async"
             >
             <div class="intro-vignette" aria-hidden="true"></div>
           </div>
@@ -55,23 +82,50 @@
         <img class="corner corner-tr" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
         <img class="corner corner-bl" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
         <img class="corner corner-br" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
+
+        <div class="intro-status-bar">
+          <span class="live-dot" aria-hidden="true"></span>
+          <span>PORTFÓLIO HUD // ENGENHARIA DE SOFTWARE · SALVADOR, BA</span>
+        </div>
+
         <p class="intro-welcome">BEM-VINDO AO MEU PORTFÓLIO.</p>
+
         <div class="intro-desc">
           <p>
             SOU ENGENHEIRO DE SOFTWARE PLENO COM MAIS DE 10 ANOS DE TRAJETÓRIA EM TECNOLOGIA —
             DO INÍCIO COMO TÉCNICO EM INFORMÁTICA ATÉ A ENTREGA DE SISTEMAS FULL STACK, DADOS,
             AUTOMAÇÃO E SOLUÇÕES COM IA.
           </p>
-          <p>
+          <p class="intro-desc-extra">
             AQUI VOCÊ ENCONTRA MINHA TRAJETÓRIA PROFISSIONAL, PROJETOS REAIS NO GITHUB, MINHA
             STACK DE TECNOLOGIAS, CONQUISTAS E CANAIS DIRETOS PARA CONVERSARMOS.
           </p>
         </div>
-        <div class="intro-actions">
-          <button type="button" class="hud-outline-btn hud-outline-btn--lg" id="enter-system-btn">
-            EXPLORAR PORTFÓLIO
-          </button>
-          <span class="intro-hint">[ENTER]</span>
+
+        <div class="intro-highlights" aria-label="Especialidades principais">
+          <span class="intro-chip">10+ ANOS TECH</span>
+          <span class="intro-chip">FULL STACK</span>
+          <span class="intro-chip">DADOS &amp; BI</span>
+          <span class="intro-chip">IA &amp; AUTOMAÇÃO</span>
+        </div>
+
+        <div class="intro-actions-wrap">
+          <div class="intro-actions">
+            <button type="button" class="hud-solid-btn hud-outline-btn--lg intro-enter-btn" id="enter-system-btn">
+              <span>EXPLORAR PORTFÓLIO</span>
+              <span aria-hidden="true">→</span>
+            </button>
+            <span class="intro-hint">[ENTER]</span>
+          </div>
+
+          <div class="intro-quick-links">
+            <button type="button" class="hud-outline-btn intro-quick-btn" data-enter-view="creations">
+              VER PROJETOS
+            </button>
+            <button type="button" class="hud-outline-btn intro-quick-btn" data-enter-modal="connection">
+              CONTATO &amp; CV
+            </button>
+          </div>
         </div>
       </div>
     </div>
@@ -84,6 +138,7 @@
     <div class="hud-shell" id="hud-shell">
       <!-- TOP STATUS BAR -->
       <header class="hud-topbar">
+        <!-- Desktop Stats -->
         <div class="topbar-stats">
           <div class="stat-group" title="Mais de 10 anos de trajetória em tecnologia, de técnico em informática à engenharia de software">
             <span class="stat-value">10+</span>
@@ -102,34 +157,73 @@
           </button>
         </div>
 
-        <!-- Mobile Menu Button -->
+        <!-- Mobile Compact Identity Pill -->
         <button
           type="button"
-          class="mobile-menu-btn"
-          id="mobile-menu-btn"
-          aria-expanded="false"
-          aria-controls="hud-sidebar-left"
+          class="mobile-brand-btn"
+          data-nav-view="about"
+          aria-label="Ver perfil de Tauan Gramacho"
         >
-          PERFIL &amp; MENU
+          <span class="mobile-brand-avatar">
+            <img src="assets/tauan-profile.jpeg?v=2" alt="" width="34" height="34" decoding="async">
+          </span>
+          <span class="mobile-brand-text">
+            <strong>TAUAN GRAMACHO</strong>
+            <span><i class="live-dot" aria-hidden="true"></i>ENG. DE SOFTWARE</span>
+          </span>
         </button>
 
+        <!-- Mobile Right Actions -->
+        <div class="mobile-topbar-actions">
+          <button
+            type="button"
+            class="mobile-contact-btn"
+            data-open-modal="connection"
+            aria-label="Abrir contatos e currículo"
+          >
+            CONTATO
+          </button>
+          <button
+            type="button"
+            class="mobile-menu-btn"
+            id="mobile-menu-btn"
+            aria-expanded="false"
+            aria-controls="hud-sidebar-left"
+          >
+            <span>PERFIL</span>
+            <span class="mobile-menu-icon" aria-hidden="true">☰</span>
+          </button>
+        </div>
+
+        <!-- Desktop Meta & Clocks -->
         <div class="topbar-meta">
+          <button type="button" class="meta-link" data-replay-intro title="Voltar para a tela inicial de boas-vindas">INTRO</button>
           <button type="button" class="meta-link" data-open-modal="credits">CRÉDITOS</button>
           <span class="meta-clock">
             <span class="meta-muted">SALVADOR:</span>
-            <strong id="clock-server">--:--</strong>
+            <strong class="js-clock-server" id="clock-server">--:--</strong>
           </span>
           <span class="meta-clock">
             <span class="meta-muted">LOCAL:</span>
-            <strong id="clock-local">--:--</strong>
+            <strong class="js-clock-local" id="clock-local">--:--</strong>
           </span>
         </div>
       </header>
 
+      <!-- Mobile Slide-Over Drawer Backdrop -->
+      <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop" hidden></div>
+
       <!-- MAIN 3-COLUMN HUD BODY -->
       <div class="hud-body">
-        <!-- LEFT PROFILE SIDEBAR -->
+        <!-- LEFT PROFILE SIDEBAR (Slide-Over Drawer on Mobile) -->
         <aside class="hud-sidebar-left" id="hud-sidebar-left" aria-label="Perfil de Tauan Gramacho">
+          <div class="mobile-drawer-head">
+            <span class="mobile-drawer-title">// PERFIL &amp; SISTEMA</span>
+            <button type="button" class="mobile-drawer-close" id="mobile-drawer-close" aria-label="Fechar painel de perfil">
+              ✕
+            </button>
+          </div>
+
           <div class="profile-top">
             <button
               type="button"
@@ -146,6 +240,9 @@
                   src="assets/tauan-profile.jpeg?v=2"
                   alt="Foto de perfil de Tauan Gramacho"
                   class="avatar-photo"
+                  width="764"
+                  height="1024"
+                  decoding="async"
                 >
                 <div class="avatar-vignette" aria-hidden="true"></div>
                 <span class="avatar-hover-tag">VER PERFIL</span>
@@ -211,6 +308,98 @@
               TRANSFORMAR NECESSIDADES REAIS EM SOLUÇÕES SIMPLES E ESCALÁVEIS.
             </p>
           </div>
+
+          <!-- Mobile-Only Extended Drawer Controls (Mirrors Right Sidebar & Topbar Meta cleanly) -->
+          <div class="mobile-drawer-extras">
+            <div class="drawer-section">
+              <span class="drawer-section-label">ATUAÇÃO &amp; IDIOMAS</span>
+              <div class="drawer-role-card">
+                <strong>FORWARD DEPLOYED ENGINEER</strong>
+                <span>SOFTWARE · DADOS · IA · END-TO-END</span>
+              </div>
+              <div class="lang-badges">
+                <div class="lang-badge">
+                  <strong>PT-BR</strong>
+                  <span>NATIVO</span>
+                </div>
+                <a
+                  class="lang-badge"
+                  href="https://cert.efset.org/en/q6HL1Z"
+                  target="_blank"
+                  rel="noreferrer"
+                  title="Ver certificado EF SET"
+                >
+                  <strong>EN · B1</strong>
+                  <span>EF SET ↗</span>
+                </a>
+              </div>
+              <div class="drawer-cv-row">
+                <a
+                  class="quest-cv-btn"
+                  href="assets/curriculo-tauan-gramacho-pt.pdf?v=2"
+                  download="curriculo-tauan-gramacho-pt.pdf"
+                  data-download-cv
+                >
+                  CV PT-BR
+                </a>
+                <a
+                  class="quest-cv-btn"
+                  href="assets/curriculo-tauan-gramacho-en.pdf?v=2"
+                  download="curriculo-tauan-gramacho-en.pdf"
+                  data-download-cv
+                >
+                  CV EN
+                </a>
+              </div>
+            </div>
+
+            <div class="drawer-section">
+              <span class="drawer-section-label">ACESSO RÁPIDO &amp; SISTEMA</span>
+              <div class="drawer-quick-grid">
+                <button type="button" class="hud-outline-btn" data-nav-view="about">
+                  QUEM É TAUAN
+                </button>
+                <button type="button" class="hud-outline-btn" data-replay-intro>
+                  TELA INICIAL
+                </button>
+              </div>
+
+              <div class="drawer-sys-controls">
+                <button type="button" class="sys-toggle is-on" data-toggle-sfx aria-pressed="true">
+                  <span>EFEITOS SONOROS</span>
+                  <span class="sys-toggle-box">
+                    <img class="hud-icon-svg icon-on" src="assets/hud/icon-check.svg" alt="" width="24" height="24">
+                    <img class="hud-icon-svg icon-off" src="assets/hud/icon-close.svg" alt="" width="24" height="24">
+                  </span>
+                </button>
+
+                <button type="button" class="sys-toggle" data-toggle-ambient aria-pressed="false">
+                  <span>ÁUDIO AMBIENTE</span>
+                  <span class="sys-toggle-box">
+                    <img class="hud-icon-svg icon-on" src="assets/hud/icon-check.svg" alt="" width="24" height="24">
+                    <img class="hud-icon-svg icon-off" src="assets/hud/icon-close.svg" alt="" width="24" height="24">
+                  </span>
+                </button>
+
+                <button type="button" class="sys-settings-btn" data-open-modal="visual">
+                  <span>CONFIG. VISUAIS</span>
+                  <img class="hud-icon-svg" src="assets/hud/icon-settings.svg" alt="" width="24" height="24">
+                </button>
+              </div>
+            </div>
+
+            <div class="drawer-footer-meta">
+              <button type="button" class="meta-link" data-open-modal="credits">CRÉDITOS</button>
+              <span class="meta-clock">
+                <span class="meta-muted">SSA:</span>
+                <strong class="js-clock-server">--:--</strong>
+              </span>
+              <span class="meta-clock">
+                <span class="meta-muted">LOCAL:</span>
+                <strong class="js-clock-local">--:--</strong>
+              </span>
+            </div>
+          </div>
         </aside>
 
         <!-- CENTER VIEWPORT FRAME -->
@@ -225,18 +414,26 @@
                ================================================= -->
           <section class="hud-view hud-view--home is-active" data-view="beginning" aria-label="Início">
             <img
-              src="assets/hud/hero-whale.png"
+              src="assets/hud/hero-whale.jpg"
               alt=""
               class="home-hero-art"
+              width="1344"
+              height="896"
+              decoding="async"
               aria-hidden="true"
             >
+            <div class="home-hero-scrim" aria-hidden="true"></div>
+
             <div class="home-overlay-top">
+              <span class="home-kicker-badge">// ENGENHARIA DE SOFTWARE · DADOS · IA</span>
               <h2 class="home-statement">
                 CONSTRUO SOFTWARE QUE ORGANIZA OPERAÇÃO, ESCALA PROCESSO E GERA DECISÃO.
               </h2>
               <p class="home-subtitle">
                 <span class="live-dot" aria-hidden="true"></span>
-                <span id="typed-status">ENGENHARIA DE SOFTWARE COM BASE FORTE EM DADOS, AUTOMAÇÃO E ENTREGA.</span>
+                <span class="typed-wrap">
+                  <span id="typed-status">FORWARD DEPLOYED ENGINEER · SOFTWARE, DADOS, IA E ENTREGA END-TO-END.</span><span class="typed-cursor" aria-hidden="true">_</span>
+                </span>
               </p>
             </div>
 
@@ -247,12 +444,12 @@
                   <strong>ENGENHEIRO DE SOFTWARE PLENO</strong>
                 </div>
                 <div class="fact-pill">
-                  <span>FOCO</span>
-                  <strong>FORWARD DEPLOYED · IA · DADOS · FULL STACK</strong>
-                </div>
-                <div class="fact-pill">
                   <span>FORMAÇÃO</span>
                   <strong>ENGENHEIRO DE SOFTWARE · UCSAL</strong>
+                </div>
+                <div class="fact-pill fact-pill--wide">
+                  <span>FOCO</span>
+                  <strong>FORWARD DEPLOYED · IA · DADOS · FULL STACK</strong>
                 </div>
               </div>
               <div class="home-cta-row">
@@ -264,7 +461,7 @@
                 </button>
                 <a
                   class="hud-outline-btn"
-                  href="assets/curriculo-tauan-gramacho-pt.pdf"
+                  href="assets/curriculo-tauan-gramacho-pt.pdf?v=2"
                   download="curriculo-tauan-gramacho-pt.pdf"
                   data-download-cv
                 >
@@ -272,7 +469,7 @@
                 </a>
                 <a
                   class="hud-outline-btn"
-                  href="assets/curriculo-tauan-gramacho-en.pdf"
+                  href="assets/curriculo-tauan-gramacho-en.pdf?v=2"
                   download="curriculo-tauan-gramacho-en.pdf"
                   data-download-cv
                 >
@@ -287,18 +484,23 @@
                ================================================= -->
           <section class="hud-view hud-view--logs" data-view="logs" aria-label="Trajetória">
             <div class="view-inner view-inner--logs">
-              <h2 class="view-kicker">REGISTRO DE TRAJETÓRIA INICIALIZADO.</h2>
+              <h2 class="view-kicker" id="logs-top-anchor">REGISTRO DE TRAJETÓRIA INICIALIZADO.</h2>
+
+              <!-- Quick Log Switcher Pills (Instant access on mobile & desktop) -->
+              <div class="hud-quick-pills" id="log-quick-pills" aria-label="Atalhos de experiência">
+                <!-- Populated dynamically by script.js -->
+              </div>
 
               <div class="log-active-bar">
                 <span class="log-active-title" id="log-title">
-                  ENTRADA: ANALISTA DE DADOS — NEOENERGIA COELBA COI
+                  ENTRADA: DESENVOLVEDOR DE SOFTWARE PLENO — SOFTWARE, DADOS &amp; IA
                 </span>
-                <span class="log-active-date" id="log-date">DATA: MAI 2025 - ATUAL</span>
+                <span class="log-active-date" id="log-date">DATA: SET 2026 - ATUAL</span>
               </div>
 
               <div class="log-meta-lines">
-                <p><span>LOCAL:</span> <strong id="log-location">NEOENERGIA COELBA COI · SALVADOR, BA</strong></p>
-                <p><span>STATUS:</span> <strong id="log-status">EM ATUAÇÃO · DADOS &amp; AUTOMAÇÃO</strong></p>
+                <p><span>LOCAL:</span> <strong id="log-location">SALVADOR, BA · ENGENHARIA DE SOFTWARE &amp; DADOS</strong></p>
+                <p><span>STATUS:</span> <strong id="log-status">EM ATUAÇÃO · FORWARD DEPLOYED · FULL STACK, DADOS &amp; IA</strong></p>
               </div>
 
               <div class="log-cards-grid" id="log-cards-grid">
@@ -308,7 +510,7 @@
               <div class="log-center-cta">
                 <a
                   class="hud-outline-btn"
-                  href="assets/curriculo-tauan-gramacho-pt.pdf"
+                  href="assets/curriculo-tauan-gramacho-pt.pdf?v=2"
                   download="curriculo-tauan-gramacho-pt.pdf"
                   data-download-cv
                 >
@@ -316,7 +518,7 @@
                 </a>
                 <a
                   class="hud-outline-btn"
-                  href="assets/curriculo-tauan-gramacho-en.pdf"
+                  href="assets/curriculo-tauan-gramacho-en.pdf?v=2"
                   download="curriculo-tauan-gramacho-en.pdf"
                   data-download-cv
                 >
@@ -325,7 +527,7 @@
               </div>
 
               <div class="older-logs">
-                <h3 class="older-logs-heading">REGISTROS DE EXPERIÊNCIA &amp; FORMAÇÃO:</h3>
+                <h3 class="older-logs-heading">REGISTROS COMPLETOS DE EXPERIÊNCIA &amp; FORMAÇÃO:</h3>
                 <div class="older-logs-list" id="older-logs-list">
                   <!-- Populated dynamically by script.js -->
                 </div>
@@ -353,26 +555,28 @@
                         cy="60"
                         r="48"
                         stroke-dasharray="301.59"
-                        stroke-dashoffset="60.3"
+                        stroke-dashoffset="50.26"
                       />
                     </svg>
                     <div class="progress-ring-label">
-                      <strong id="ach-count">4/6</strong>
+                      <strong id="ach-count">5/6</strong>
                       <span>PROGRESSO</span>
                     </div>
                   </div>
 
-                  <p class="ach-summary">
-                    CADA MARCO REPRESENTA PREMIAÇÕES ACADÊMICAS, ENTREGAS REAIS EM SOFTWARE,
-                    DADOS E EVOLUÇÃO CONTÍNUA COMO ENGENHEIRO.
-                  </p>
-                  <p class="ach-summary">
-                    TEM UM DESAFIO TÉCNICO OU PROJETO EM MENTE? ENVIE SUA PROPOSTA ABAIXO.
-                  </p>
+                  <div class="ach-sidebar-copy">
+                    <p class="ach-summary">
+                      CADA MARCO REPRESENTA PREMIAÇÕES ACADÊMICAS, ENTREGAS REAIS EM SOFTWARE,
+                      DADOS E EVOLUÇÃO CONTÍNUA COMO ENGENHEIRO.
+                    </p>
+                    <p class="ach-summary ach-summary--sub">
+                      TEM UM DESAFIO TÉCNICO OU PROJETO EM MENTE? ENVIE SUA PROPOSTA ABAIXO.
+                    </p>
 
-                  <button type="button" class="hud-outline-btn hud-outline-btn--full" data-open-modal="hire">
-                    ENVIAR DESAFIO
-                  </button>
+                    <button type="button" class="hud-outline-btn hud-outline-btn--full" data-open-modal="hire">
+                      ENVIAR DESAFIO
+                    </button>
+                  </div>
                 </div>
 
                 <!-- Center Cards Column -->
@@ -381,21 +585,16 @@
                 </div>
 
                 <!-- Right Filters Column -->
-                <div class="ach-filters">
+                <div class="ach-filters" aria-label="Filtrar conquistas">
                   <label class="ach-filter-item">
                     <input type="checkbox" value="achieved" checked>
                     <span class="ach-checkbox"></span>
-                    <span>CONQUISTADAS</span>
+                    <span>CONQUISTADAS <em id="filter-count-achieved">(5)</em></span>
                   </label>
                   <label class="ach-filter-item">
                     <input type="checkbox" value="in-progress" checked>
                     <span class="ach-checkbox"></span>
-                    <span>EM ANDAMENTO</span>
-                  </label>
-                  <label class="ach-filter-item">
-                    <input type="checkbox" value="todo" checked>
-                    <span class="ach-checkbox"></span>
-                    <span>PRÓXIMAS METAS</span>
+                    <span>EM EVOLUÇÃO <em id="filter-count-progress">(1)</em></span>
                   </label>
                 </div>
               </div>
@@ -407,11 +606,16 @@
                ================================================= -->
           <section class="hud-view hud-view--creations" data-view="creations" aria-label="Projetos">
             <div class="view-inner view-inner--creations">
-              <h2 class="view-kicker">PROJETOS &amp; REPOSITÓRIOS</h2>
+              <h2 class="view-kicker" id="creations-top-anchor">PROJETOS &amp; REPOSITÓRIOS</h2>
 
               <!-- Carousel Archive Mode (Figma 6:2) -->
               <div class="creations-carousel-view" id="creations-carousel-view">
-                <div class="carousel-stage">
+                <!-- Quick Jump Project Selector -->
+                <div class="hud-quick-pills" id="projects-quick-pills" aria-label="Selecionar projeto">
+                  <!-- Populated dynamically by script.js -->
+                </div>
+
+                <div class="carousel-stage" id="carousel-stage">
                   <button
                     type="button"
                     class="carousel-card carousel-card--side carousel-card--prev"
@@ -421,7 +625,7 @@
 
                   <button
                     type="button"
-                    class="carousel-arrow"
+                    class="carousel-arrow carousel-arrow--desktop"
                     id="carousel-prev-btn"
                     aria-label="Anterior"
                   >&lsaquo;</button>
@@ -432,7 +636,7 @@
 
                   <button
                     type="button"
-                    class="carousel-arrow"
+                    class="carousel-arrow carousel-arrow--desktop"
                     id="carousel-next-btn"
                     aria-label="Próximo"
                   >&rsaquo;</button>
@@ -443,6 +647,17 @@
                     id="carousel-next-card"
                     aria-label="Próximo projeto"
                   ></button>
+                </div>
+
+                <!-- Mobile & Tablet Compact Carousel Controls -->
+                <div class="carousel-mobile-nav">
+                  <button type="button" class="hud-outline-btn carousel-mobile-btn" id="carousel-mobile-prev">
+                    &lsaquo; ANTERIOR
+                  </button>
+                  <span class="carousel-swipe-hint" id="carousel-mobile-counter">1 / 8</span>
+                  <button type="button" class="hud-outline-btn carousel-mobile-btn" id="carousel-mobile-next">
+                    PRÓXIMO &rsaquo;
+                  </button>
                 </div>
 
                 <div class="carousel-details" id="carousel-details">
@@ -471,7 +686,7 @@
                     ENGENHARIA DE DADOS, AUTOMAÇÃO E INFRAESTRUTURA REAL.
                   </p>
                   <p class="stack-intro-hint">
-                    CLIQUE EM QUALQUER MÓDULO PARA INSPECIONAR TODAS AS FERRAMENTAS.
+                    SELECIONE QUALQUER MÓDULO PARA INSPECIONAR AS FERRAMENTAS.
                   </p>
                   <div class="stack-detail-panel" id="stack-detail-panel">
                     <!-- Active stack domain details -->
@@ -528,6 +743,18 @@
                       DE SOFTWARE PELA UCSAL, COM INGLÊS B1 CERTIFICADO (EF SET).
                     </p>
                   </article>
+
+                  <div class="about-cta-bar">
+                    <button type="button" class="hud-solid-btn" data-open-modal="hire">
+                      FALAR SOBRE PROJETO
+                    </button>
+                    <button type="button" class="hud-outline-btn" data-nav-view="logs">
+                      VER TRAJETÓRIA
+                    </button>
+                    <button type="button" class="hud-outline-btn" data-nav-view="creations">
+                      VER PROJETOS
+                    </button>
+                  </div>
                 </div>
 
                 <div class="about-hologram-frame">
@@ -536,21 +763,28 @@
                   <img class="corner corner-bl" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
                   <img class="corner corner-br" src="assets/hud/corner-bracket.svg" alt="" width="9" height="9">
                   <img
-                    src="assets/hud/about-wireframe.png"
+                    src="assets/hud/about-wireframe.jpg"
                     alt="Representação holográfica sci-fi"
                     class="about-hologram-img"
+                    width="600"
+                    height="1200"
+                    loading="lazy"
+                    decoding="async"
                   >
                 </div>
               </div>
             </div>
           </section>
 
-          <!-- BOTTOM 5-TAB HUD NAVIGATION (Anchored on viewport bottom like Figma) -->
+          <!-- BOTTOM 5-TAB HUD NAVIGATION (Anchored on viewport bottom on desktop & mobile dock) -->
           <nav class="hud-bottom-nav" aria-label="Navegação principal do sistema">
             <button type="button" class="nav-tab is-active" data-nav-view="beginning">
               <div class="nav-tab-head">
                 <img class="nav-tab-hex nav-tab-hex--active" src="assets/hud/hex-tab-active.svg" alt="" width="151" height="23">
                 <img class="nav-tab-hex nav-tab-hex--inactive" src="assets/hud/hex-tab-inactive.svg" alt="" width="151" height="23">
+                <svg class="nav-tab-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/>
+                </svg>
                 <span>INÍCIO</span>
               </div>
               <div class="nav-tab-sub">
@@ -562,6 +796,9 @@
               <div class="nav-tab-head">
                 <img class="nav-tab-hex nav-tab-hex--active" src="assets/hud/hex-tab-active.svg" alt="" width="151" height="23">
                 <img class="nav-tab-hex nav-tab-hex--inactive" src="assets/hud/hex-tab-inactive.svg" alt="" width="151" height="23">
+                <svg class="nav-tab-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M4 6h16M4 12h16M4 18h10"/>
+                </svg>
                 <span>TRAJETÓRIA</span>
               </div>
               <div class="nav-tab-sub">
@@ -573,6 +810,9 @@
               <div class="nav-tab-head">
                 <img class="nav-tab-hex nav-tab-hex--active" src="assets/hud/hex-tab-active.svg" alt="" width="151" height="23">
                 <img class="nav-tab-hex nav-tab-hex--inactive" src="assets/hud/hex-tab-inactive.svg" alt="" width="151" height="23">
+                <svg class="nav-tab-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 2l2.9 6.1L22 9.2l-5 4.8 1.2 6.9L12 17.7 5.8 20.9 7 14 2 9.2l7.1-1.1L12 2z"/>
+                </svg>
                 <span>CONQUISTAS</span>
               </div>
               <div class="nav-tab-sub">
@@ -584,6 +824,9 @@
               <div class="nav-tab-head">
                 <img class="nav-tab-hex nav-tab-hex--active" src="assets/hud/hex-tab-active.svg" alt="" width="151" height="23">
                 <img class="nav-tab-hex nav-tab-hex--inactive" src="assets/hud/hex-tab-inactive.svg" alt="" width="151" height="23">
+                <svg class="nav-tab-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7z"/>
+                </svg>
                 <span>PROJETOS</span>
               </div>
               <div class="nav-tab-sub">
@@ -595,6 +838,9 @@
               <div class="nav-tab-head">
                 <img class="nav-tab-hex nav-tab-hex--active" src="assets/hud/hex-tab-active.svg" alt="" width="151" height="23">
                 <img class="nav-tab-hex nav-tab-hex--inactive" src="assets/hud/hex-tab-inactive.svg" alt="" width="151" height="23">
+                <svg class="nav-tab-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 12l10 5 10-5M2 17l10 5 10-5"/>
+                </svg>
                 <span>STACK</span>
               </div>
               <div class="nav-tab-sub">
@@ -650,7 +896,7 @@
               <div class="quest-cv-group" aria-label="Download do currículo em português ou inglês">
                 <a
                   class="quest-cv-btn"
-                  href="assets/curriculo-tauan-gramacho-pt.pdf"
+                  href="assets/curriculo-tauan-gramacho-pt.pdf?v=2"
                   download="curriculo-tauan-gramacho-pt.pdf"
                   data-download-cv
                 >
@@ -658,7 +904,7 @@
                 </a>
                 <a
                   class="quest-cv-btn"
-                  href="assets/curriculo-tauan-gramacho-en.pdf"
+                  href="assets/curriculo-tauan-gramacho-en.pdf?v=2"
                   download="curriculo-tauan-gramacho-en.pdf"
                   data-download-cv
                 >
@@ -669,7 +915,7 @@
           </div>
 
           <div class="system-controls">
-            <button type="button" class="sys-toggle is-on" id="toggle-sfx" aria-pressed="true">
+            <button type="button" class="sys-toggle is-on" id="toggle-sfx" data-toggle-sfx aria-pressed="true">
               <span>EFEITOS SONOROS</span>
               <span class="sys-toggle-box">
                 <img class="hud-icon-svg icon-on" src="assets/hud/icon-check.svg" alt="" width="24" height="24">
@@ -677,7 +923,7 @@
               </span>
             </button>
 
-            <button type="button" class="sys-toggle" id="toggle-ambient" aria-pressed="false">
+            <button type="button" class="sys-toggle" id="toggle-ambient" data-toggle-ambient aria-pressed="false">
               <span>AMBIENTE</span>
               <span class="sys-toggle-box">
                 <img class="hud-icon-svg icon-on" src="assets/hud/icon-check.svg" alt="" width="24" height="24">
@@ -701,27 +947,32 @@
   <div class="modal-backdrop" id="modal-backdrop" hidden>
     <!-- MODAL 1: OPEN FOR HIRE (Figma 4:1289) -->
     <div class="hud-modal hud-modal--left" id="modal-hire" role="dialog" aria-modal="true" aria-labelledby="hire-title" hidden>
-      <h2 class="modal-title" id="hire-title">ABERTO A PROJETOS</h2>
-      <p class="modal-subtitle">ADORARIA OUVIR SOBRE SEU PROJETO OU OPORTUNIDADE!</p>
+      <div class="modal-head-row">
+        <div>
+          <h2 class="modal-title" id="hire-title">ABERTO A PROJETOS</h2>
+          <p class="modal-subtitle">ADORARIA OUVIR SOBRE SEU PROJETO OU OPORTUNIDADE!</p>
+        </div>
+        <button type="button" class="modal-close-x" data-close-modal aria-label="Fechar modal">✕</button>
+      </div>
 
       <form class="hud-form" id="hire-form">
         <div class="hud-form-panel">
           <label class="hud-field">
             <span>COMO DEVO TE CHAMAR?</span>
-            <input type="text" name="name" placeholder="SEU NOME" required>
+            <input type="text" name="name" placeholder="SEU NOME" autocomplete="name" required>
           </label>
           <label class="hud-field">
             <span>ENVIANDO DE</span>
-            <input type="email" name="email" placeholder="SEU.NOME@EMPRESA.COM" required>
+            <input type="email" name="email" placeholder="SEU.NOME@EMPRESA.COM" autocomplete="email" required>
           </label>
           <label class="hud-field">
             <span>DADOS TRANSMITIDOS</span>
-            <textarea name="message" rows="6" placeholder="OLÁ TAUAN, ESTOU ENTRANDO EM CONTATO SOBRE..." required></textarea>
+            <textarea name="message" rows="5" placeholder="OLÁ TAUAN, ESTOU ENTRANDO EM CONTATO SOBRE..." required></textarea>
           </label>
         </div>
 
         <div class="modal-actions">
-          <button type="submit" class="hud-solid-btn">ENVIAR MENSAGEM [ENTER]</button>
+          <button type="submit" class="hud-solid-btn">ENVIAR VIA WHATSAPP</button>
           <button type="button" class="hud-outline-btn hud-outline-btn--dim" data-close-modal>DESCARTAR [ESC]</button>
         </div>
       </form>
@@ -729,46 +980,64 @@
 
     <!-- MODAL 2: OPEN CONNECTION / CONTATOS (Figma 4:1435) -->
     <div class="hud-modal hud-modal--left" id="modal-connection" role="dialog" aria-modal="true" aria-labelledby="conn-title" hidden>
-      <h2 class="modal-title" id="conn-title">CONECTAR COMIGO</h2>
-      <p class="modal-subtitle">CANAIS DIRETOS PARA CONVERSAR OU TROCAR IDEIAS</p>
+      <div class="modal-head-row">
+        <div>
+          <h2 class="modal-title" id="conn-title">CONECTAR COMIGO</h2>
+          <p class="modal-subtitle">CANAIS DIRETOS PARA CONVERSAR OU TROCAR IDEIAS</p>
+        </div>
+        <button type="button" class="modal-close-x" data-close-modal aria-label="Fechar modal">✕</button>
+      </div>
 
       <div class="hud-form-panel connection-panel">
         <div class="connection-links">
           <a class="conn-item" href="https://wa.me/5571996031345" target="_blank" rel="noreferrer">
             <span class="conn-kicker">WHATSAPP</span>
-            <strong>+55 71 99603-1345 · CHAMAR AGORA</strong>
+            <strong>+55 71 99603-1345 · CHAMAR AGORA ↗</strong>
           </a>
-          <a class="conn-item" href="mailto:tauangramacho.dev@gmail.com">
-            <span class="conn-kicker">EMAIL</span>
-            <strong>tauangramacho.dev@gmail.com</strong>
-          </a>
+
+          <div class="conn-item-row">
+            <a class="conn-item conn-item--grow" href="mailto:tauangramacho.dev@gmail.com">
+              <span class="conn-kicker">EMAIL</span>
+              <strong>tauangramacho.dev@gmail.com</strong>
+            </a>
+            <button
+              type="button"
+              class="conn-copy-btn"
+              id="copy-email-btn"
+              data-copy-text="tauangramacho.dev@gmail.com"
+              title="Copiar e-mail"
+            >
+              COPIAR
+            </button>
+          </div>
+
           <a class="conn-item" href="https://www.linkedin.com/in/tauan-gramacho-7b6661229/" target="_blank" rel="noreferrer">
             <span class="conn-kicker">LINKEDIN</span>
-            <strong>IN/TAUAN-GRAMACHO</strong>
+            <strong>IN/TAUAN-GRAMACHO ↗</strong>
           </a>
+
           <a class="conn-item" href="https://github.com/TauanGramacho" target="_blank" rel="noreferrer">
             <span class="conn-kicker">GITHUB</span>
-            <strong>GITHUB.COM/TAUANGRAMACHO</strong>
+            <strong>GITHUB.COM/TAUANGRAMACHO ↗</strong>
           </a>
-          <a class="conn-item" href="tel:+5571996031345">
-            <span class="conn-kicker">TELEFONE</span>
-            <strong>+55 71 99603-1345</strong>
-          </a>
-          <a class="conn-item" href="assets/curriculo-tauan-gramacho-pt.pdf" download="curriculo-tauan-gramacho-pt.pdf" data-download-cv>
-            <span class="conn-kicker">CURRÍCULO · PT-BR</span>
-            <strong>BAIXAR ARQUIVO PDF (PORTUGUÊS)</strong>
-          </a>
-          <a class="conn-item" href="assets/curriculo-tauan-gramacho-en.pdf" download="curriculo-tauan-gramacho-en.pdf" data-download-cv>
-            <span class="conn-kicker">CURRÍCULO · EN</span>
-            <strong>BAIXAR ARQUIVO PDF (INGLÊS)</strong>
-          </a>
+
+          <div class="conn-cv-split">
+            <a class="conn-item" href="assets/curriculo-tauan-gramacho-pt.pdf?v=2" download="curriculo-tauan-gramacho-pt.pdf" data-download-cv>
+              <span class="conn-kicker">CURRÍCULO · PT-BR</span>
+              <strong>BAIXAR PDF (PT) ↓</strong>
+            </a>
+            <a class="conn-item" href="assets/curriculo-tauan-gramacho-en.pdf?v=2" download="curriculo-tauan-gramacho-en.pdf" data-download-cv>
+              <span class="conn-kicker">CURRÍCULO · EN</span>
+              <strong>BAIXAR PDF (EN) ↓</strong>
+            </a>
+          </div>
         </div>
       </div>
 
       <div class="modal-actions">
-        <a class="hud-solid-btn" href="https://wa.me/5571996031345" target="_blank" rel="noreferrer">
-          ABRIR WHATSAPP
-        </a>
+        <button type="button" class="hud-solid-btn" data-open-modal="hire">
+          ENVIAR PROPOSTA
+        </button>
         <button type="button" class="hud-outline-btn hud-outline-btn--dim" data-close-modal>
           FECHAR [ESC]
         </button>
@@ -777,8 +1046,13 @@
 
     <!-- MODAL 3: CREDITS (Figma 4:1586) -->
     <div class="hud-modal hud-modal--left" id="modal-credits" role="dialog" aria-modal="true" aria-labelledby="credits-title" hidden>
-      <h2 class="modal-title" id="credits-title">CRÉDITOS</h2>
-      <p class="modal-subtitle">TUDO ENVOLVIDO NESTE PROJETO</p>
+      <div class="modal-head-row">
+        <div>
+          <h2 class="modal-title" id="credits-title">CRÉDITOS</h2>
+          <p class="modal-subtitle">TUDO ENVOLVIDO NESTE PROJETO</p>
+        </div>
+        <button type="button" class="modal-close-x" data-close-modal aria-label="Fechar modal">✕</button>
+      </div>
       <div class="credits-accent-line"></div>
 
       <dl class="credits-grid">
@@ -807,8 +1081,13 @@
 
     <!-- MODAL 4: VISUAL CONFIGURATOR (Figma 3:386) -->
     <div class="hud-modal hud-modal--center" id="modal-visual" role="dialog" aria-modal="true" aria-labelledby="visual-title" hidden>
-      <h2 class="modal-title" id="visual-title">CONFIGURADOR VISUAL</h2>
-      <p class="modal-subtitle">AJUSTE O HUD COMO FUNCIONAR MELHOR PARA VOCÊ</p>
+      <div class="modal-head-row">
+        <div>
+          <h2 class="modal-title" id="visual-title">CONFIGURADOR VISUAL</h2>
+          <p class="modal-subtitle">AJUSTE O HUD COMO FUNCIONAR MELHOR PARA VOCÊ</p>
+        </div>
+        <button type="button" class="modal-close-x" data-close-modal aria-label="Fechar modal">✕</button>
+      </div>
 
       <div class="hud-form-panel visual-panel">
         <div class="slider-group">
@@ -817,11 +1096,19 @@
             <span class="slider-readout" id="hue-readout">CRIMSON · 0°</span>
           </div>
           <input type="range" id="slider-hue" min="0" max="330" step="15" value="0" class="hud-range">
+          <div class="hue-presets-row" id="hue-presets-row" aria-label="Temas rápidos de cor">
+            <button type="button" class="hue-preset-chip is-active" data-hue-preset="0">CRIMSON</button>
+            <button type="button" class="hue-preset-chip" data-hue-preset="30">AMBER</button>
+            <button type="button" class="hue-preset-chip" data-hue-preset="120">MATRIX</button>
+            <button type="button" class="hue-preset-chip" data-hue-preset="180">CYAN</button>
+            <button type="button" class="hue-preset-chip" data-hue-preset="210">COBALT</button>
+            <button type="button" class="hue-preset-chip" data-hue-preset="270">VIOLET</button>
+          </div>
         </div>
 
-        <div class="slider-group">
+        <div class="slider-group slider-group--desktop-only">
           <div class="slider-header">
-            <span class="slider-label">ESCALA DO HUD</span>
+            <span class="slider-label">ESCALA DO HUD (DESKTOP)</span>
             <span class="slider-readout" id="size-readout">100%</span>
           </div>
           <input type="range" id="slider-size" min="92" max="106" step="2" value="100" class="hud-range">
@@ -836,15 +1123,17 @@
         </div>
 
         <div class="visual-divider"></div>
-        <p class="visual-notice">
-          AS CONFIGURAÇÕES VISUAIS SÃO ARMAZENADAS NO SEU NAVEGADOR LOCALMENTE.
-          SE ACESSAR DE OUTRO DISPOSITIVO, O PADRÃO CRIMSON SERÁ APLICADO.
-        </p>
+        <div class="visual-footer-row">
+          <p class="visual-notice">
+            CONFIGURAÇÕES SALVAS LOCALMENTE NO SEU NAVEGADOR.
+          </p>
+          <button type="button" class="visual-reset-btn" id="reset-visual-btn">RESETAR PADRÃO</button>
+        </div>
       </div>
 
       <div class="modal-actions">
-        <button type="button" class="hud-solid-btn" id="save-visual-btn">SALVAR NO DISCO [ENTER]</button>
-        <button type="button" class="hud-outline-btn hud-outline-btn--dim" id="discard-visual-btn">DESCARTAR [ESC]</button>
+        <button type="button" class="hud-solid-btn" id="save-visual-btn">SALVAR NO DISCO</button>
+        <button type="button" class="hud-outline-btn hud-outline-btn--dim" id="discard-visual-btn">DESCARTAR</button>
       </div>
     </div>
   </div>
@@ -852,6 +1141,6 @@
   <!-- Toast notification -->
   <div class="hud-toast" id="hud-toast" role="status" aria-live="polite" hidden></div>
 
-  <script src="script.js?v=3"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
